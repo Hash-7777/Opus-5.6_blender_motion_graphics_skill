@@ -1,0 +1,20 @@
+# never leave this computer: voices of people, films, pictures, anything private
+voices/
+*.wav
+!showcase/**/sound.wav
+frames/
+stills/
+films/
+out/
+*.npy
+render.log
+*.part.png
+
+scripts/hear
+scripts/encode
+__pycache__/
+.DS_Store
+*.local.md
+node_modules/
+.venv/
+venv/

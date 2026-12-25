@@ -1,0 +1,16 @@
+{
+ "name": "{{NAME}}",
+ "date": "{{DATE}}",
+ "traits": {
+  "place": "",
+  "light": "",
+  "material": "",
+  "camera": "",
+  "lettering": "",
+  "transitions": "",
+  "story": "",
+  "opening": "",
+  "music": "",
+  "ending": ""
+ }
+}

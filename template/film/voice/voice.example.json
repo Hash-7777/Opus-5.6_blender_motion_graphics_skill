@@ -1,0 +1,11 @@
+{
+ "engine": "voxcpm",
+ "ref": "me",
+ "use": "{{NAME}}",
+ "whole": true,
+ "say_as": {},
+ "landscape": {
+  "a1": "The first line, as you would tell it to a friend.",
+  "a2": "And the second one."
+ }
+}
