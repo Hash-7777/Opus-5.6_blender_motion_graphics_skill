@@ -1,4 +1,8 @@
-<p align="center"><img src="assets/banner.svg" alt="Opus 5.6 Blender Motion Graphics Skill. One sentence in. A film out." width="100%"></p>
+<p align="center"><a href="showcase/banner/scene.py"><img src="showcase/banner.webp" alt="Four solid blocks are typed as the word TEXT, turn a quarter, and the same blocks read FILM. 3D motion graphics made in Blender with this skill" width="100%"></a></p>
+
+<h1 align="center">Opus 5.6 Blender Motion Graphics Skill</h1>
+
+<p align="center"><b>Text in. Film out.</b> A free, open source skill that lets an AI agent turn one sentence into a finished 3D motion graphics video: launch films, explainers, trailers, logo animations and reels, made in Blender, narrated in your own cloned voice, scored with original music, and built on the psychology of attention.</p>
 
 <p align="center">
 <a href="https://youtu.be/tBiU9rXBn6I"><img src="assets/pills/watch.svg" alt="Watch the film" height="36"></a>
@@ -162,6 +166,23 @@ It checks your computer, asks before it installs anything, and comes back with *
 Blender 5 or newer, ffmpeg and Python, all free. Tested on a Mac with an Apple chip; written for Linux and Windows too, where the setup check tells your agent what is missing. The strongest voice engines need the Apple chip; cloning has a slower way for everything else.
 
 </details>
+
+## Questions people ask
+
+**Can an AI agent really make a video in Blender?**
+Yes. It writes each scene as Python, Blender draws it, and the agent looks at its own pictures and fixes them before you see them. Every video on this page was made that way.
+
+**Which videos can it make?**
+Product launch films, app promos, explainers, trailers, title sequences, logo animations, kinetic type and seamless loops, wide for YouTube or vertical for reels.
+
+**Can it clone my voice?**
+Yes, from about twenty seconds of reading, on your own computer. It keeps your permission on record, and refuses anybody else's voice without theirs.
+
+**Do I need a strong computer or a graphics card?**
+No. This page was rendered on a laptop with 8 GB of memory. A 30 second film in 1080p takes such a laptop one to three hours of drawing.
+
+**Can I use the films for my business?**
+Yes. The skill is MIT and the music is written for your film. If you use a voice engine, look at its own license first; the [voice guide](references/voices.md) lists them.
 
 ---
 
