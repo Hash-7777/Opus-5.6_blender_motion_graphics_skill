@@ -21,7 +21,7 @@ python3 scripts/doctor.py                      what is on this computer, and the
 python3 scripts/new_film.py <name>             a film folder that already plays: replace it piece by piece
 ```
 
-`scripts/`, `blender/` and `references/` are in this skill's folder. Export it as `SKILL`; run film commands from the film's folder. **Install nothing without the person's yes**: say what it is, who makes it, how big it is.
+`scripts/`, `blender/` and `references/` are in this skill's folder. `$SKILL` below stands for its full path: if your shell forgets settings between commands, write the path out each time. Run film commands from the film's folder. **Install nothing without the person's yes**: say what it is, who makes it, how big it is.
 
 Read `references/kit.md` before the first scene, always: it is one page and holds every call you need. Then open the finished scene in `showcase/` closest in *technique* to your shot. Read the others when their step comes.
 

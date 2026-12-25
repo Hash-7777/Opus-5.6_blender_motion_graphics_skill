@@ -3,7 +3,7 @@
 """Turns the drawn pictures into films with sound and into light loops for a page.
 
   python3 showcase/clips.py [clip ...]        showcase/<clip>.mp4 (1080p, with sound) and showcase/<clip>.webp (a loop)
-  python3 showcase/clips.py hero              all eight cut together on one beat, for the top of the page
+  python3 showcase/clips.py hero              showcase/hero.webp: all eight cut together on one beat
 """
 import os, subprocess, sys, tempfile
 from PIL import Image
@@ -41,7 +41,7 @@ def loop(name, files, w, q, ms, look=''):
 
 
 def main():
-    for c in sys.argv[1:] or CLIPS + ['hero']:
+    for c in sys.argv[1:] or CLIPS:
         if c == 'hero':          # sixteen pictures each: a beat at 112 to the minute, every cut on the strongest second of its clip
             best = dict(pins=36, sand=36, globe=74, silk=88, watch=62, neon=74, paper=60, flat=84); files = [f'{FRAMES}/{k}/frames/{i:05d}.png' for k in ('silk', 'globe', 'flat', 'watch', 'sand', 'neon', 'paper', 'pins') for i in range(best[k], best[k] + 20)]
             loop('hero', files, 960, 56, 33)
