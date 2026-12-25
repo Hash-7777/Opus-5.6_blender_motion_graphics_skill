@@ -1,4 +1,4 @@
-<p align="center"><a href="showcase/banner/scene.py"><img src="showcase/banner.webp" alt="Four solid blocks are typed as the word TEXT, turn a quarter, and the same blocks read FILM. 3D motion graphics made in Blender with this skill" width="100%"></a></p>
+<p align="center"><a href="https://youtu.be/tBiU9rXBn6I"><img src="assets/hashcortx-5-film.webp" alt="The HashCortx 5 release film, 3D motion graphics made in Blender with this skill: a robot hand reaches for a gold coin on a space station, everything turns to wire mesh, stars build a star, and a beam rises over Egypt at night. Click to watch it on YouTube" width="100%"></a></p>
 
 <h1 align="center">Opus 5.6 Blender Motion Graphics Skill</h1>
 
@@ -12,11 +12,9 @@
 <a href="https://github.com/Hash-7777/Opus-5.6_blender_motion_graphics_skill"><img src="assets/pills/star.svg" alt="Star it" height="36"></a>
 </p>
 
-<h2 align="center">Keep your eyes on the coin.</h2>
+<h3 align="center">Keep your eyes on the coin.</h3>
 
-<p align="center"><a href="https://youtu.be/tBiU9rXBn6I"><img src="assets/hashcortx-5-film.webp" alt="The HashCortx 5 release film: a robot hand reaches for a gold coin on a space station, everything turns to wire mesh, stars build a star, and a beam rises over Egypt at night. Click to watch it on YouTube" width="100%"></a></p>
-
-<p align="center"><b>This whole film was made and rendered with this skill.</b><br>
+<p align="center"><b>The whole film up there was made and rendered with this skill.</b><br>
 No camera. No studio. No editing program. One small laptop.<br>
 <a href="https://youtu.be/tBiU9rXBn6I">Watch the HashCortx 5 release film, 2:34</a></p>
 

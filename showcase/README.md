@@ -13,7 +13,7 @@ Eight clips of five seconds, made with this skill to show how far apart two film
 | [`paper`](paper/scene.py) | a whale made by hand | warmth, and the flaws of a hand | a flat drawing bent along the arc of its own jump; two pictures a pose |
 | [`flat`](flat/scene.py) | one dot becomes everything | constant change, always on the beat | shapes that leave at once and arrive softly; delays from the distance to the center |
 
-And the wide loop at the top of the page, [`banner`](banner/scene.py): four blocks that read TEXT from the front and FILM from the side. Each block is what two letters have in common, one cut through it from the front and one from the right, so it works for any two words of the same length whose letters have ink at every height.
+And one wide loop, [`banner`](banner.webp), from [its own scene](banner/scene.py): four blocks that read TEXT from the front and FILM from the side. Each block is what two letters have in common, one cut through it from the front and one from the right, so it works for any two words of the same length whose letters have ink at every height.
 
 [`sound.py`](sound.py) holds the eight scores, on the same moments as the pictures.
 

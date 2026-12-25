@@ -3,7 +3,7 @@
 """Turns the drawn pictures into films with sound and into light loops for a page.
 
   python3 showcase/clips.py [clip ...]        showcase/<clip>.mp4 (1080p, with sound) and showcase/<clip>.webp (a loop)
-  python3 showcase/clips.py banner            showcase/banner.webp alone, the wide loop for the top of the page
+  python3 showcase/clips.py banner            showcase/banner.webp alone, the wide TEXT to FILM loop
   python3 showcase/clips.py hero              showcase/hero.webp: all eight cut together on one beat
 """
 import os, subprocess, sys, tempfile

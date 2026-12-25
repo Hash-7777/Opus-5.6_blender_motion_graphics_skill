@@ -2,7 +2,7 @@
 # Copyright (c) 2026 Seif Hashish. MIT License.
 # Draws the showcase clips, one after another. Finished pictures are kept, so it can be stopped and started again.
 #   showcase/render.sh                 all of them, 1920x1080
-#   showcase/render.sh banner          the wide loop at the top of the page, 1920x600
+#   showcase/render.sh banner          the wide TEXT to FILM loop, 1920x600
 #   showcase/render.sh pins neon       only these;  RES=640x360 SPP=8 for a quick look
 cd "$(dirname "$0")" || exit 1
 export KIT="$PWD/../blender" GPU_MAX="${GPU_MAX:-90}"; SIZE="${RES:-}"
