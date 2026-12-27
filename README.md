@@ -1,22 +1,23 @@
-<p align="center"><a href="https://youtu.be/tBiU9rXBn6I"><img src="assets/hashcortx-5-film.webp" alt="The HashCortx 5 release film, 3D motion graphics made in Blender with this skill: a robot hand reaches for a gold coin on a space station, everything turns to wire mesh, stars build a star, and a beam rises over Egypt at night. Click to watch it on YouTube" width="100%"></a></p>
+<p align="center"><a href="V2_TEASER_LINK"><img src="assets/v2/teaser.webp" alt="The version 2 teaser, made in Blender with this skill: a sailfish leaps in an old harbor, a ring of light turns it into a red sports car, the car outruns an explosion and opens into its parts. Click to watch it on YouTube" width="100%"></a></p>
 
 <h1 align="center">Opus 5.6 Blender Motion Graphics Skill</h1>
 
 <p align="center"><b>Text in. Film out.</b> A free, open source skill that lets an AI agent turn one sentence into a finished 3D motion graphics video: launch films, explainers, trailers, logo animations and reels, made in Blender, narrated in your own cloned voice, scored with original music, and built on the psychology of attention.</p>
 
 <p align="center">
-<a href="https://youtu.be/tBiU9rXBn6I"><img src="assets/pills/watch.svg" alt="Watch the film" height="36"></a>
+<a href="V2_TEASER_LINK"><img src="assets/pills/watch.svg" alt="Watch the film" height="36"></a>
+<a href="#new-in-version-2"><img src="assets/pills/new.svg" alt="New in version 2" height="36"></a>
 <a href="#start"><img src="assets/pills/start.svg" alt="Get it" height="36"></a>
 <a href="GUIDE.md"><img src="assets/pills/guide.svg" alt="First film in 5 minutes" height="36"></a>
 <a href="#one-skill-eight-worlds"><img src="assets/pills/worlds.svg" alt="Eight worlds" height="36"></a>
 <a href="https://github.com/Hash-7777/Opus-5.6_blender_motion_graphics_skill"><img src="assets/pills/star.svg" alt="Star it" height="36"></a>
 </p>
 
-<h3 align="center">Keep your eyes on the coin.</h3>
+<h3 align="center">He went fishing. He caught a sports car.</h3>
 
 <p align="center"><b>The whole film up there was made and rendered with this skill.</b><br>
-No camera. No studio. No editing program. One small laptop.<br>
-<a href="https://youtu.be/tBiU9rXBn6I">Watch the HashCortx 5 release film, 2:34</a></p>
+No camera. No studio. No video credits. One MacBook Air with 8 GB of memory, in under 12 hours.<br>
+<a href="V2_TEASER_LINK">Watch the version 2 teaser, 1:30</a></p>
 
 <p align="center">
 <img src="assets/pills/opus.svg" alt="Made for Opus 5.6" height="36">
@@ -28,6 +29,41 @@ No camera. No studio. No editing program. One small laptop.<br>
 <img src="assets/pills/local.svg" alt="Voices stay local" height="36">
 <a href="LICENSE"><img src="assets/pills/license.svg" alt="MIT, free forever" height="36"></a>
 </p>
+
+---
+
+<a href="https://youtu.be/tBiU9rXBn6I"><img src="assets/hashcortx-5-film.webp" alt="The HashCortx 5 release film, 3D motion graphics made in Blender with this skill: a robot hand reaches for a gold coin on a space station, everything turns to wire mesh, stars build a star, and a beam rises over Egypt at night. Click to watch it on YouTube" width="100%"></a>
+
+**Keep your eyes on the coin.** The same skill, another world: a robot hand, a gold coin, a space station, Egypt at night. [Watch the HashCortx 5 release film, 2:34](https://youtu.be/tBiU9rXBn6I)
+
+---
+
+<a name="new-in-version-2"></a>
+
+## <img src="assets/new.svg" width="26" align="top"> &nbsp;New in version 2
+
+<img src="assets/v2/draft.webp" alt="One shot of the teaser: a line moves across it, on one side the quick sketch, on the other the finished picture. Both show the fish turning into the car at the same moment" width="100%">
+
+**See your film before you render it.** On the left of the line, the sketch. On the right, the finished film. The sketch is every picture of your film, moving, with its light and its sound, minutes after the scenes are written. So you change your mind in the afternoon, and not the morning after.
+
+<a href="references/drafts.md"><img src="assets/pills/more4.svg" alt="How to check it before the night" height="36"></a>
+
+<table>
+<tr>
+<td width="50%" valign="top"><img src="assets/v2/change.webp" alt="A ring of light passes over a sailfish and every scale behind it turns over into the skin of a red car" width="100%"><br><b>One thing becomes another.</b> No fade, no melting. The new skin starts on the old one, turns over and lands. Give it any two objects.</td>
+<td width="50%" valign="top"><img src="assets/v2/looks.webp" alt="One ride round a red car while the picture changes from real to clay, blueprint, heat and lines" width="100%"><br><b>One shot, five looks.</b> Real, clay, blueprint, heat, lines. Change them on the beat.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="assets/v2/fire.webp" alt="A tanker explodes and the car flies out of the blast while time stands almost still" width="100%"><br><b>Fire that is solved, not drawn.</b> Once. Then play it at any speed, or stop time in the middle of the blast.</td>
+<td width="50%" valign="top"><img src="assets/v2/water.webp" alt="A sailfish bursts out of the harbor, hangs in the air and falls onto the lens in a spray of drops" width="100%"><br><b>A leap with weight.</b> Time runs, hangs, and gravity takes over. Every drop flies its own way.</td>
+</tr>
+</table>
+
+<img src="assets/v2/apart.webp" alt="The car opens into its parts, all drawn in white lines, and the camera flies through the seats" width="100%">
+
+**Open it up and fly through.** Paint that turns darker where it bends away, wet roads made of stones, brushed metal, badges from your own logo, a phone in somebody's hand for a camera, and a check for flashes that are too fast. The car, the fish and the old man are the film's own models and are not in the download. The tools are, and the skill builds yours.
+
+<a href="references/things.md"><img src="assets/pills/more5.svg" alt="What makes things look real" height="36"></a>
 
 ---
 
@@ -88,6 +124,7 @@ All eight were made in Blender, from code, on a laptop with 8 GB of memory. Thei
 |---|---|
 | The logo melts by second three | Everything is a real object, sharp at any size |
 | "Make the lamp warmer" gives you another room | It changes the lamp |
+| You wait, and then you see it move | You see it move first, then you render |
 | Same glow, same drums, same video as everybody | It remembers your last films and refuses to repeat them |
 | A robot reads your script | You do, from twenty seconds of reading |
 | You find the mistake after you post | It hunts flashes, black holes, bad sound and wrong words first |
@@ -150,9 +187,10 @@ It checks your computer, asks before it installs anything, and comes back with *
 | [`SKILL.md`](SKILL.md) | the whole method: twelve steps from a sentence to a film |
 | [`AGENTS.md`](AGENTS.md) | the short way in, for any agent |
 | [`GUIDE.md`](GUIDE.md) | for you |
-| [`references/`](references/) | ideas, psychology, branding, realism, motion, voices, sound, workflow, crew, traps |
-| [`blender/`](blender/) | lens, light, materials with wear, physics, a tracer for your logo |
-| [`scripts/`](scripts/) | the clock, the voices, the sound studio, a renderer that survives a night, the checks |
+| [`references/`](references/) | ideas, psychology, branding, realism, real things, motion, drafts, voices, sound, workflow, crew, traps |
+| [`blender/`](blender/) | lens, light, materials with wear, physics, fire, water, looks, one thing into another, a tracer for your logo |
+| [`browser/`](browser/) | draws the quick sketch of the whole film, on your computer only |
+| [`scripts/`](scripts/) | the clock, the voices, the sound studio, a renderer that survives a night, the checks, the files that go out |
 | [`showcase/`](showcase/) | the eight clips and their source |
 
 </details>
@@ -161,7 +199,7 @@ It checks your computer, asks before it installs anything, and comes back with *
 <summary><b>What it needs</b></summary>
 <br>
 
-Blender 5 or newer, ffmpeg and Python, all free. Tested on a Mac with an Apple chip; written for Linux and Windows too, where the setup check tells your agent what is missing. The strongest voice engines need the Apple chip; cloning has a slower way for everything else.
+Blender 5 or newer, ffmpeg and Python, all free. A browser of the Chromium family for the quick sketch; without one it draws a slower preview. Tested on a Mac with an Apple chip; written for Linux and Windows too, where the setup check tells your agent what is missing. The strongest voice engines need the Apple chip; cloning has a slower way for everything else.
 
 </details>
 
@@ -178,6 +216,9 @@ Yes, from about twenty seconds of reading, on your own computer. It keeps your p
 
 **Do I need a strong computer or a graphics card?**
 No. This page was rendered on a laptop with 8 GB of memory. A 30 second film in 1080p takes such a laptop one to three hours of drawing.
+
+**What does it cost?**
+The skill is free, MIT, with its guide inside. No video credits, no MCP server. You need an agent to run it: for Opus 5.6 that is a Claude plan that includes Opus.
 
 **Can I use the films for my business?**
 Yes. The skill is MIT and the music is written for your film. If you use a voice engine, look at its own license first; the [voice guide](references/voices.md) lists them.

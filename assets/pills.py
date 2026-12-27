@@ -15,6 +15,7 @@ ICON = dict(
 PILLS = dict(
     watch=('Watch the film', 'play', 1), start=('Get it', 'down', 0), guide=('First film in 5 minutes', 'book', 0), worlds=('Eight worlds', 'grid', 0), star=('Star it', 'star', 0),
     opus=('Made for Opus 5.6', 'spark', 0), blender=('Real Blender 3D', 'cube', 0), voice=('Your voice, cloned', 'voice', 0), psychology=('Psychology built in', 'eye', 0), score=('Composes its own score', 'note', 0), laptop=('Runs on an 8 GB laptop', 'laptop', 0), license=('MIT, free forever', 'key', 0), local=('Voices stay local', 'lock', 0),
+    new=('New in version 2', 'spark', 0), more4=('How to check it before the night', 'eye', 0), more5=('What makes things look real', 'cube', 0),
     more1=('Read the psychology', 'eye', 0), more2=('Set up your voice', 'voice', 0), more3=('Open the Blender kit', 'cube', 0),
     s1=('One true thing', 1, 0), s2=('Twelve ideas', 2, 0), s3=('Hook test', 3, 0), s4=('Three stills', 4, 0), s5=('You pick one', 5, 1), s6=('Voice', 6, 0), s7=('Score', 7, 0), s8=('Small film', 8, 0), s9=('A stranger objects', 9, 0), s10=('Full film', 10, 0), s11=('Posts', 11, 1))
 size, tall = 15, 36

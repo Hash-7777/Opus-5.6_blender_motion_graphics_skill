@@ -23,8 +23,8 @@ def _plain(m):
             if not t: return [.6, .6, .6]
             s = t[0]
         return list(s.default_value[:3])
-    pic = next((L.from_node.image for L in I['Emission Color'].links if L.from_node.type == 'TEX_IMAGE'), None); k = 1 if I['Emission Strength'].links else I['Emission Strength'].default_value; num = lambda n, other: other if I[n].links else I[n].default_value
-    return dict(c=color(I['Base Color']), metal=num('Metallic', .8), rough=num('Roughness', .5), own=[0, 0, 0] if I['Emission Strength'].links and not pic else [q * k for q in I['Emission Color'].default_value[:3]] if not pic else [k] * 3, clear=num('Transmission Weight', 0), coat=num('Coat Weight', .5), pic=pic)
+    pic = next((L.from_node.image for L in I['Emission Color'].links if L.from_node.type == 'TEX_IMAGE'), None); k = (1 if pic else .4) if I['Emission Strength'].links else I['Emission Strength'].default_value; num = lambda n, other: other if I[n].links else I[n].default_value
+    return dict(c=color(I['Base Color']), metal=num('Metallic', .8), rough=num('Roughness', .5), own=[0, 0, 0] if I['Emission Color'].links and not pic else [q * k for q in I['Emission Color'].default_value[:3]] if not pic else [k] * 3, clear=num('Transmission Weight', 0), coat=num('Coat Weight', .5), pic=pic)
 
 def _solid(me, uv):
     """Points, normals and triangles, a hard edge kept hard: a corner that looks another way becomes a point of its own. Also which corner of the mesh each point came from."""

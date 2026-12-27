@@ -4,6 +4,7 @@ description: Turns one sentence into a finished motion graphics film, made in Bl
 license: MIT
 metadata:
   author: Seif Hashish
+  version: 2.0.0
 ---
 
 # Blender motion graphics
