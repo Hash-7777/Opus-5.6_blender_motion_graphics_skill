@@ -20,8 +20,8 @@ Never tell the viewer that a drawn thing is not real; they know. Say what was do
 - A lamp is a dark house, a thin line of light, small framed blocks of glass, a clear cover. Round white bulbs are a toy's.
 - Wheels carry half the look: large, thin forked spokes with bright cut faces, a dark barrel behind them, a dished middle, drilled discs. A grille is real honeycomb, not stripes.
 - **Paint:** `lacquer`. Metal under a clear coat, a deeper version of the same color where it turns away, never black. A coat at full strength turns a door seen flat into silver.
-- **The underside exists.** Trays with beads and bolts, a tunnel, pipes, a shaft, arms, bellows, ribs on the castings. It is dark there and pure metal shows nothing in the dark: metal .3 to .7 with real grays, and a weak soft light from below that stands for the road.
-- It sits on springs: it leans, dives and rises on what the wheels meet, and the wheels stay on the road while the body moves over them. A wheel that turns more than half a turn in one picture must be turned, never moved in straight lines, or it shrinks.
+- **The underside exists.** Trays with beads and bolts, a tunnel, pipes, a shaft, arms, bellows, ribs on the castings. It is dark there and pure metal shows nothing in the dark: metal .3 to .7 with real grays, and a weak soft light from below that stands for the road (`bounce`).
+- It sits on springs (`ride` in `blender/physics.py`): it leans, dives and rises on what the wheels meet, and the wheels stay on the road while the body moves over them. A landing or a blast is a kick with a time. A wheel that turns more than half a turn in one picture must be turned, never moved in straight lines, or it shrinks.
 - A dark patch under it, or it floats.
 
 ## A road
@@ -32,27 +32,29 @@ Never tell the viewer that a drawn thing is not real; they know. Say what was do
 
 - What a photograph shows and memory does not: the eye is larger, darker and lower than you think, wet, with a ring and a lid. Color edges are broken. The skin is satin with fine grain, wet only in patches.
 - Head, body and mouth are one skin. Behind the corner of the mouth a row of points is one ring; in front of it, two.
-- It moves by its muscles: a wave runs along the spine, and what the head gains the tail gives. Fins, ears, a sail, a tail are springs pushed by the body's own acceleration (`spring`): they lag, overshoot and flutter. Work out every point for every picture and play it back (`play`), so that the blur is right too.
+- It moves by its muscles: a wave runs along the spine, and what the head gains the tail gives (`swim`). Fins, ears, a sail, a tail are springs pushed by the body's own acceleration (`spring`): they lag, overshoot and flutter. Work out every point for every picture and play it back (`play`), so that the blur is right too.
 - One slow speed from end to end is a slide, not a leap (`tempo`, see motion.md).
 
 ## A person
 
 - From behind or from the side, in side light, with one job in the hands. Hat, hair and hands do the acting; a face full in the picture is the hardest thing there is.
-- Give a pose as a few angles for each picture; let arms and legs reach for what they hold and stand on.
+- Give a pose as a few angles for each picture; let arms and legs reach for what they hold and stand on (`reach` finds the elbow).
 - Clothes are cloth, solved once for each shot over a hidden body, a little too large for it, held only at cuffs, collar and waist. Collars, belts and straps hide where it is held. Real folds beat any noise.
-- A rod, a bow, a branch bends by force times length over its own stiffness, worked out for every picture, and swings on when let go. A drawn bend looks drawn. What is mounted on it lies along it, on a foot shaped like it, and turns with it.
+- A rod, a bow, a branch bends by force times length over its own stiffness (`bent`), worked out for every picture, and swings on when let go (`spring` on the force). A drawn bend looks drawn. What is mounted on it lies along it, on a foot shaped like it, and turns with it.
 
 ## Water
 
-`spray`, `crown`, `threads` (`blender/water.py`). Every drop flies by its own gravity and its own air. The first ring is low and torn; a high smooth one is whipped cream. **Close to the lens round drops look like cotton balls:** few, small, stretched shapes of clear glass there, and one real picture of that moment before the night.
+**The surface:** `sea` (`blender/daylight.py`), a long swell, small cat's-paws, calm patches, and where something breaks through a mound, rings and foam that tears into lace. Water has hardly a color of its own: it shows what stands round it, so build the other shore first.
+
+**In the air:** `spray`, `crown`, `threads` (`blender/water.py`). Every drop flies by its own gravity and its own air. The first ring is low and torn; a high smooth one is whipped cream. **Close to the lens round drops look like cotton balls:** `beads` there, few and small, clear and stretched along their flight, `away` for what would fly into the lens, and one real picture of that moment before the night.
 
 ## Fire and smoke
 
-`fire`, `firelight`, `puffs` (`blender/fire.py`). Solve it once, then play it at any speed: time that stops in the middle of a blast is the shot people remember. A black hole in its middle is too much soot. Its light must reach the ground and every metal thing near it. What it throws is torn sheet, bent the way it was round, and falls by gravity.
+`fire`, `firelight`, `puffs` (`blender/fire.py`). Solve it once, then play it at any speed: time that stops in the middle of a blast is the shot people remember. A black hole in its middle is too much soot. Its light must reach the ground and every metal thing near it. What it throws is torn sheet, bent the way it was round, and falls by gravity (`scraps`).
 
 ## Glass
 
-A single sheet needs its back side told that light is leaving: with a Fresnel node, 1 divided by the index there. Otherwise the pane that happens to be wound the other way becomes a mirror, and one lamp of a pair goes dark.
+A single sheet needs its back side told that light is leaving: with a Fresnel node, 1 divided by the index there. Otherwise the pane that happens to be wound the other way becomes a mirror, and one lamp of a pair goes dark. `pane` does it.
 
 ## A badge
 

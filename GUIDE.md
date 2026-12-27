@@ -45,7 +45,7 @@ What helps, if you have it: your logo file, real screenshots, one true thing nob
 | the words, and two or three voices if there is a narrator | say what you would never say |
 | a moving sketch of the whole film, then the film small, with its sound | **this is the moment to be picky**: name the second |
 | a time and a size for the full film | say yes, keep the charger in and the lid open |
-| the film, a thumbnail, and texts to post | post it yourself; the skill never posts for you |
+| the film, three thumbnails, three titles, and texts for each site | pick, and post it yourself; the skill never posts for you |
 
 A 30 second film takes an hour or two of your agent's work, and one to three hours of drawing at 1080p on a small laptop. It can run overnight, it shows how far it is, and it can be stopped and started again.
 

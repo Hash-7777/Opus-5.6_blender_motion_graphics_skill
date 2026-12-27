@@ -9,13 +9,13 @@ python3 $SKILL/scripts/render_film.py draft            every shot, joined with s
 python3 $SKILL/scripts/render_film.py draft open       one shot drawn anew, after a change
 ```
 
-Blender hands each scene over once: shapes, their places on every picture, the lens, sun, lamps and sky. A hidden browser draws it, a few hundredths of a second a picture, with shadows and with the blur of movement. The scene file does not change. Measured on a small laptop: 9.5 seconds of film, 285 pictures, in 24 seconds, everything included.
+Blender hands each scene over once: shapes, their places on every picture, the lens, sun, lamps and sky. A hidden browser draws it, a few hundredths of a second a picture, with shadows and with the blur of movement. The scene file does not change. The color of a pattern is read point by point, so give a thing that lives by its markings (an animal, a painted sign) a net fine enough to hold them. Measured on a small laptop: 9.5 seconds of film, 285 pictures, in 24 seconds, everything included.
 
 | True in the draft | Missing in the draft |
 |---|---|
-| the cuts, the speed, every movement, cloth and other shapes that change, thrown water | fire and smoke (the log names them) |
-| where light and shadow fall, how bright a picture is | patterns inside a material: wood, wear, relief |
-| the main color, metal and shine of each thing, pictures on screens | soft focus |
+| the cuts, the speed, every movement, cloth and other shapes that change, thrown water | fire and smoke (the log names them); clear drops near the lens are only faint dots |
+| where light and shadow fall, how bright a picture is | relief, and patterns finer than the net of the mesh: they become their average |
+| the painted colors of each thing, spots and stripes and dirt as well, its metal and shine, pictures on screens | soft focus |
 
 **So judge there:** the story, the order, the rhythm, dead seconds, jumps, whether a leap has weight, whether words can be read in time, whether the lens goes through something. **Not there:** surfaces, faces, fire, the last ten percent of the light. Those need one real picture each, in the engine of the film.
 

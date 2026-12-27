@@ -60,15 +60,18 @@ RES=640x360 SPP=8   a look                             RES=1920x1080 SPP=16   fo
 | `fall(t, height, bounce)` `hits(height, bounce)` | where it is; when it strikes, for the sound |
 | `tell('drop', hits=hits(.25, .2))` | writes moments to `sound/drop.json`, so that the score strikes with the picture |
 | `rattle` `swing` `sway` `snap` `cup_waves` `ring` | a plate settling, a lamp swinging, a stem in wind, a magnet closing, coffee trembling, rings on water |
+| `thrown(t, place, speed, floor=0)` `ride(way, seconds)` | a piece in the air until it lies; a body on springs over its wheels |
+| `bent(foot, way, length, pull)` `reach(shoulder, hand, upper, lower, side)` `swim(places, t)` | a rod under load; where the elbow is; a body that swims |
 
 | More, each `from <file> import ...` | |
 |---|---|
 | `alive`: `tempo([(1, 1.3), (30, .2), (60, 1.1)], 1)` `spring` `play` `phone` `pull` | time that runs fast and slow; loose parts that lag; a shape with every point given; a hand-held lens; moving focus |
 | `change`: `front = turn_into([cup], [bell], 12, 60)` | one thing becomes another, plate by plate |
 | `looks`: `look_as('lines')`, or `LOOK=lines` when drawing | the same shot in lines, print, clay or heat |
-| `matter`: `lacquer` `tarmac` `brushed` `through` `under` `air` `form` `skinned` `badge` | paint, road, brushed metal, thin and waxy things, distance, soft blocks and skins, a mark as a badge |
-| `water`: `spray(crown(place), clock, wet())` | drops by the hundred thousand (`ENGINE=cycles`) |
-| `fire`: `fire(place, moment, 'sim/blast')` `firelight` `puffs` | a solved fireball at any speed, its light, smoke left behind (`ENGINE=cycles`) |
+| `daylight`: `daylight(11, 205)` `sea((0, 4), clock)` `bounce(at)` | sun, air and clouds; water with foam where something broke through; light from the ground |
+| `matter`: `lacquer` `pane` `tarmac` `brushed` `through` `under` `air` `form` `skinned` `badge` | paint, a sheet of glass, road, brushed metal, thin and waxy things, distance, soft blocks and skins, a mark as a badge |
+| `water`: `spray(crown(place), clock, wet())` `beads(rows, clock, clear())` `away` | drops by the hundred thousand; real clear ones near the lens (`ENGINE=cycles`) |
+| `fire`: `fire(place, moment, 'sim/blast')` `firelight` `puffs` `scraps` | a solved fireball at any speed, its light, smoke left behind, what it throws (`ENGINE=cycles`) |
 | `quick`: `quick()` just before `go()` | the same picture in less time, for `ENGINE=cycles` |
 
 ## Patterns worth knowing

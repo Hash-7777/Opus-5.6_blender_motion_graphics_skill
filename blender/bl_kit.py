@@ -13,7 +13,7 @@ from the film's own folder, which holds assets/ (the real screens and the produc
 scripts/render_shot.sh does these in order for several shots. Settings from the environment:
 RES=1920x1080  ENGINE=eevee (quick) or cycles (follows every ray)  DEVICE=cpu keeps cycles off the graphics chip
 SPP=auto (samples a pixel: what 'fit' found for this shot on this computer, else 8, or 96 for cycles; or a number)
-PACE=1 (1.3 plays every move 1.3 times quicker)  OUT=folder  and for cycles NOISE=0.02  BOUNCES=7
+PACE=1 (1.3 plays every move 1.3 times quicker)  OUT=folder  and for cycles NOISE=0.02  BOUNCES=7  THROUGH=4 (skins of glass or water light may cross)
 LOOK=lines, print, clay or heat: the same shot as something else (looks.py)
 POOL=512 (megabytes for shadows in eevee: 1024, 1536, 2048; a log that says 'Shadow buffer full' needs the next one, or pictures
 get stripes on their walls or light through them)
@@ -56,7 +56,7 @@ def start(name, frames, fps=30, view='AgX - Medium High Contrast', exposure=0.0)
                 c.device = 'GPU'; break
         c.samples = samples(name, 96); c.use_adaptive_sampling = True
         c.adaptive_threshold = float(os.environ.get('NOISE', 0.02)); c.adaptive_min_samples = 12; c.use_denoising = True; c.denoiser = 'OPENIMAGEDENOISE'; c.denoising_use_gpu = c.device == 'GPU'; c.denoising_quality = 'BALANCED'; c.denoising_prefilter = os.environ.get('CLEAN', 'ACCURATE')
-        c.max_bounces = int(os.environ.get('BOUNCES', 7)); c.diffuse_bounces = 3; c.glossy_bounces = 3; c.transmission_bounces = 4
+        c.max_bounces = int(os.environ.get('BOUNCES', 7)); c.diffuse_bounces = 3; c.glossy_bounces = 3; c.transmission_bounces = int(os.environ.get('THROUGH', 4))
         c.caustics_reflective = c.caustics_refractive = False; c.sample_clamp_indirect = 10; c.blur_glossy = 0.6
         c.seed = 0; c.use_animated_seed = True
     r.use_persistent_data = False;        # keeping data between frames filled 8 GB and doubled the time

@@ -7,6 +7,7 @@ Then in a scene:
   o = fire((0, 0, 0), lambda f: 4 + f * .5, 'sim/blast')        which moment of it is shown on picture f, so that time can run, crawl or stop
   light = firelight((0, 0, 3), lambda f: 30000 * ...)            its glow on everything round it, without paling the fire
   m = vapor(); puffs(lambda t: place, 0, 1.5, m)                 smoke or dust left behind along a way
+  scraps((0, 0, 2), lambda f: seconds)                            what a blast throws: torn sheet that turns, falls, strikes the ground and lies, and sparks
 Fire and smoke need ENGINE=cycles to look right. A fireball costs most of a night when its skin is ragged: here it stands in a plain box, and its folds are
 worked out once a picture (quick.py does the same for smoke). A black hole in the middle means too much soot: soot=.6."""
 import bpy, json, math, os, random, sys, time
@@ -87,4 +88,23 @@ def puffs(way, begin, end, m, every=.085, wind=(1.6, .5), rise=.7, grow=1.0, lif
     while t < min(end, clock(s.frame_end) + .01):
         bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=2, radius=1.0); o = bpy.context.object; o.name = 'puff'; o.data.materials.append(m); p0 = Vector(way(t)) + Vector((q.uniform(-.2, .2), q.uniform(-.25, .25), 0)) * grow; st = Vector((q.uniform(1.0, 1.5), q.uniform(.7, 1.0), q.uniform(.6, .85))); age = lambda f, t=t: max(0, clock(f) - t)
         bake(o, 'location', lambda f, p0=p0, age=age: p0 + Vector((wind[0] * age(f), wind[1] * age(f), rise * age(f) ** .8 * .9))); bake(o, 'scale', lambda f, st=st, age=age: st * (.12 + 1.35 * (1 - math.exp(-age(f) * 2.2))) * grow if 0 < age(f) < life else (.0001,) * 3); bake(o, 'color', lambda f, age=age: (1, 1, 1, math.exp(-age(f) * 1.3))); out.append(o); t += every
+    return out
+
+def scraps(at, clock, n=150, seed=5, sparks=400, reach=1.0, spread=(3, .8, .7), floor=.05, color='#a7a9ac'):
+    """clock(f): seconds since the blast, so that they hang when time does. Bent the way the thing was round, torn at the edge, bright outside and burnt towards the rip;
+    many small ones, few large. Boxes and triangles here are what makes a blast look like a game. Heavy: cut n in half before you cut anything else."""
+    from mathutils import Quaternion; from physics import thrown; from surfaces import Surface
+    q = random.Random(seed); s = bpy.context.scene; S = Surface('torn'); rip = ((S.x * S.x + S.y * S.y) ** .5 + (S.noise(5, 5, .65) - .5) * .30).step(.16, .44); g = S.noise(3, 6); h = S.noise(60, 4); S.done(S.color(color, (g.step(.4, .7) * .5, '#6f665c'), (rip * .95, '#1a1613'), (rip.step(.35, .6) * rip.step(.6, .85, 1, 0) * .6, '#5d3a5a')), rip * .5 + h * .08 + .26, [(g, .02), (h, .002)], metal=.9); burnt = mat('charred', '#121110', .9); kinds, out = [], []
+    for v in range(9):
+        r = random.Random(100 + v); K, R = 96, 9; ph = [r.uniform(0, 6.28) for _ in range(9)]; am = [r.uniform(.4, 1) for _ in range(9)]; wide = r.uniform(.45, .95); curl = r.uniform(.25, .75) * r.choice((1, 1, -1)); A = [2 * math.pi * i / K for i in range(K)]
+        rim = [.46 * (1 + .20 * am[0] * math.sin(2 * a + ph[0]) + .16 * am[1] * math.sin(3 * a + ph[1]) + .10 * am[2] * math.sin(5 * a + ph[2]) + .055 * am[3] * math.sin(11 * a + ph[3]) + .035 * am[4] * math.sin(23 * a + ph[4]) + .02 * r.uniform(-1, 1)) for a in A]; V = [(0, 0)] + [(rim[i] * k / R * math.cos(A[i]), rim[i] * k / R * math.sin(A[i]) * wide) for k in range(1, R + 1) for i in range(K)]
+        def bent(x, y): d = math.hypot(x, y) / .5; return (x, y, curl * (x * x * 1.1 + .3 * y * y) + .10 * am[5] * math.sin(x * 5 + ph[5]) * math.cos(y * 6 + ph[6]) + .10 * am[7] * d ** 3 * math.sin(3 * math.atan2(y, x) + ph[7]) + .02 * math.sin(x * 19 + ph[8]) * math.sin(y * 17))
+        F = [(0, 1 + i, 1 + (i + 1) % K) for i in range(K)] + [(1 + (k - 1) * K + i, 1 + k * K + i, 1 + k * K + (i + 1) % K, 1 + (k - 1) * K + (i + 1) % K) for k in range(1, R) for i in range(K)]; o = mesh('scrap', [bent(*p) for p in V], F, S.m if v % 3 else burnt, 180); kinds.append(o.data); bpy.data.objects.remove(o)
+    def throw(o, low, high, up, spin):
+        a, e = q.uniform(0, 6.28), q.uniform(*up); k = q.uniform(low, high) * reach; v = (math.cos(a) * math.cos(e) * k, math.sin(a) * math.cos(e) * k, math.sin(e) * k); p = [at[i] + q.uniform(-1, 1) * spread[i] for i in range(3)]; p[2] = max(p[2], floor + .02); s.collection.objects.link(o); bake(o, 'location', lambda f: Vector(thrown(clock(f), p, v, floor=floor)[0])); out.append(o)
+        if spin:
+            ax = Vector([q.uniform(-1, 1) for _ in range(3)]).normalized(); w = q.uniform(-14, 14); lies = next((t / 30 for t in range(1, 400) if not thrown(t / 30, p, v, floor=floor)[1]), 99); o.rotation_mode = 'QUATERNION'; bake(o, 'rotation_quaternion', lambda f: Quaternion(ax, w * min(lies, max(0, clock(f)))))
+    for i in range(n): g = .05 + 1.05 * q.random() ** 4.2; o = bpy.data.objects.new('scrap', kinds[i % 9]); o.scale = (g, g * q.uniform(.5, 1), g); m = o.modifiers.new('thick', 'SOLIDIFY'); m.thickness = .012 / max(g, .1); m.offset = 0; throw(o, 9, 30, (.12, 1.25), True)
+    d = mesh('spark', [(0, 0, .5), (.35, 0, -.2), (-.2, .3, -.2), (-.2, -.3, -.2)], [(0, 1, 2), (0, 2, 3), (0, 3, 1), (1, 3, 2)], glow('spark', '#ff6a14', 9)); hot = d.data; bpy.data.objects.remove(d)
+    for i in range(sparks): o = bpy.data.objects.new('spark', hot); o.scale = (q.uniform(.012, .034),) * 3; throw(o, 14, 44, (-.05, 1.35), False)
     return out

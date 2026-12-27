@@ -7,6 +7,7 @@
   through(S, color, share)    light that goes through a thin thing: a leaf, a lamp cover
   under(S, color, depth)      light that goes in and comes out beside: wax, skin, glaze
   lacquer(name, ...)          car paint: metal flakes under a clear coat, darker where it turns away
+  pane(name, tint, dust)      one thin sheet of glass: a window, a windshield, a lamp cover, the same from both sides
   tarmac(name, wet)           a road: stones standing out of tar, texture at every size, water only in the low places
   air(turn, up)               depth: with distance everything goes over into the color of the air. Call it last, before go()
   form(name, size)            a block as a caster or a press makes it: no flat side, no hard corner
@@ -42,6 +43,13 @@ def lacquer(name='lacquer', color='#a80014', flakes='#dc0c2c', away='#3a020c', m
     """A coat at full strength turns a panel seen flat into silver: .35 keeps the color. 'away' is the color where it turns from the lens: deep, never black."""
     s = Surface(name); lw = s.n.new('ShaderNodeLayerWeight'); lw.inputs[0].default_value = .5; turn = N(s.t, lw.outputs['Facing']); grit = s.noise(900, 2).step(.48, .62); low = s.noise(3, 6, .65).step(.45, .75) * dirt
     return s.done(s.color(color, (grit * .55, flakes), (turn.step(.35, 1.0) * .5, away), (low * .5, '#6a5a48')), .30 + low * .5, metal=metal, coat=coat)
+
+
+def pane(name='pane', tint=(.80, .86, .84), dust=.12):
+    """A sheet without thickness: one sees in through a little color, the sky lies on it, more the flatter one looks, and dust catches the sun. Its back side is told that light
+    is leaving, or the sheet whose skin happens to be wound the other way turns into a mirror."""
+    s = Surface(name); n, l = s.n, s.l; d = (s.noise(3, 6, .65).step(.45, .8) * dust + s.noise(6, 5).step(.4, .8) * dust * .3).min(.6); s.I['Base Color'].default_value = (*lin('#b9ab96'), 1); s.I['Roughness'].default_value = .85; t = n.new('ShaderNodeBsdfTransparent'); t.inputs[0].default_value = (*tint, 1); g = n.new('ShaderNodeBsdfGlossy'); g.inputs['Roughness'].default_value = .012
+    f = n.new('ShaderNodeFresnel'); l.new((N(s.t, s.geo.outputs['Backfacing']) * (1 / 1.52 - 1.52) + 1.52).sock, f.inputs[0]); a, b = n.new('ShaderNodeMixShader'), n.new('ShaderNodeMixShader'); l.new((N(s.t, f.outputs[0]) * 1.25 + .035).min(1.0).sock, a.inputs[0]); l.new(t.outputs[0], a.inputs[1]); l.new(g.outputs[0], a.inputs[2]); l.new(d.sock, b.inputs[0]); l.new(a.outputs[0], b.inputs[1]); l.new(s.b.outputs[0], b.inputs[2]); l.new(b.outputs[0], n['Material Output'].inputs['Surface']); s.m.surface_render_method = 'BLENDED'; s.m.use_transparency_overlap = False; return s.m
 
 
 def tarmac(name='tarmac', wet=0.0):

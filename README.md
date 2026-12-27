@@ -61,9 +61,15 @@ No camera. No studio. No video credits. One MacBook Air with 8 GB of memory, in 
 
 <img src="assets/v2/apart.webp" alt="The car opens into its parts, all drawn in white lines, and the camera flies through the seats" width="100%">
 
-**Open it up and fly through.** Paint that turns darker where it bends away, wet roads made of stones, brushed metal, badges from your own logo, a phone in somebody's hand for a camera, and a check for flashes that are too fast. The car, the fish and the old man are the film's own models and are not in the download. The tools are, and the skill builds yours.
+**Open it up and fly through.** A low sun in real air, clouds it lights from its own side, a sea that carries the sky and tears into foam. Paint that turns darker where it bends away, wet roads made of stones, glass, brushed metal, badges from your own logo. Cars that sit on their springs, rods that bend by the pull, drops that hit the lens. Ray traced on a small laptop, with the settings written down. The car, the fish and the old man are the film's own models and are not in the download. The tools are, and the skill builds yours.
 
 <a href="references/things.md"><img src="assets/pills/more5.svg" alt="What makes things look real" height="36"></a>
+
+<img src="assets/v2/thumbs.webp" alt="Three thumbnails for the same film: a car on an old man's fishing line with the words Got one, half a fish and half a car with the words It was a fish, and a car leaping from an explosion with the words zero dollars in video credits" width="100%">
+
+**Then it gets people to press play.** Three thumbnails with three different ideas, tested down to the size of a stamp. Three titles. A description, chapters on the real cuts, a caption for each site, and a plan for the day it goes out. You post it; it never posts for you.
+
+<a href="references/posting.md"><img src="assets/pills/more6.svg" alt="Read the posting guide" height="36"></a>
 
 ---
 
@@ -176,7 +182,7 @@ It checks your computer, asks before it installs anything, and comes back with *
 - **It throws away the obvious.** Twelve ideas, each with the odds that anyone else would have it. The likely ones go.
 - **It looks at its own work.** Draw, look, object, fix. Then a critic who has never seen the plan.
 - **It composes.** A new score for every film, on the same clock as the picture. Nothing from a library.
-- **It finishes.** The film, a thumbnail, titles and captions, ready to post.
+- **It finishes.** The film, thumbnails, titles, description and captions, ready to post.
 
 <details>
 <summary><b>What is in the folder</b></summary>
@@ -187,8 +193,8 @@ It checks your computer, asks before it installs anything, and comes back with *
 | [`SKILL.md`](SKILL.md) | the whole method: twelve steps from a sentence to a film |
 | [`AGENTS.md`](AGENTS.md) | the short way in, for any agent |
 | [`GUIDE.md`](GUIDE.md) | for you |
-| [`references/`](references/) | ideas, psychology, branding, realism, real things, motion, drafts, voices, sound, workflow, crew, traps |
-| [`blender/`](blender/) | lens, light, materials with wear, physics, fire, water, looks, one thing into another, a tracer for your logo |
+| [`references/`](references/) | ideas, psychology, branding, realism, real things, motion, drafts, voices, sound, posting, workflow, crew, traps |
+| [`blender/`](blender/) | lens, light, materials with wear, sun and sky, physics, fire, water, looks, one thing into another, a tracer for your logo |
 | [`browser/`](browser/) | draws the quick sketch of the whole film, on your computer only |
 | [`scripts/`](scripts/) | the clock, the voices, the sound studio, a renderer that survives a night, the checks, the files that go out |
 | [`showcase/`](showcase/) | the eight clips and their source |

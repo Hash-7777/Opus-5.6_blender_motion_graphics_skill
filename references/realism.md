@@ -12,7 +12,7 @@ The 3D has to say something true. Before building, finish this sentence: *this s
 
 In the order that matters. A shot that looks computer-made is nearly always failing one of the first three.
 
-1. **One light with a reason.** A window, a sun, a lamp. Then a weak second one so shadows are not black. Move it or let it change: a sun crossing a wall and a bulb coming on are the cheapest believable movement there is.
+1. **One light with a reason.** A window, a sun, a lamp. Out of doors `daylight(up, turn)` (`blender/daylight.py`): a sun 6 to 15 degrees high and from the side draws every edge. Then a weak second one so shadows are not black. Move it or let it change: a sun crossing a wall and a bulb coming on are the cheapest believable movement there is.
 2. **True size and a true lens.** Build in meters. 45 to 85 mm for things on a table, 28 to 40 for places. Let the aperture follow: a small thing close up has a shallow field, a courtyard does not.
 3. **Nothing is even.** Take surfaces from `blender/surfaces.py`, or build one with its `Surface`: color, shine and relief vary together, at three sizes at once (across the room, at arm's length, nose to it), and each has a history: thrown, brushed, handled, damp at the foot. Every edge is rounded, by a millimeter on small things, while flat faces stay truly flat.
 4. **Things touch and hold each other.** A floating part needs a rod, a wire or a hand. Contact shadows, a foot under a screen, coffee in the cup.
@@ -26,13 +26,13 @@ In the order that matters. A shot that looks computer-made is nearly always fail
 - `ease` for cameras. For **things**, `blender/physics.py`: they fall, strike, rock, swing and settle by the real equations, in real seconds (`sec(f)`). A thing that glides to a stop in the air reads as a cartoon. Keep `land` for lettering and flat graphics.
 - **A knock goes somewhere.** What lands shakes what it lands on: the coffee ripples, the screen trembles, the camera feels a millimeter of it. Keep one list of knocks (when, how hard) and feed them all from it, and the sound too.
 - Nothing stays perfectly still outdoors, and nothing sways for ever: every movement dies away at its own rate, tall things slowly, short things quickly.
-- Motion blur stays on (a half-frame shutter). It is most of what makes movement look filmed.
+- Motion blur stays on (a half-frame shutter; in bright sun a phone is faster: `scene.render.motion_blur_shutter = .22` for slowed time, or drops and wheels turn to mush). It is most of what makes movement look filmed.
 - One camera move with a purpose: it ends where the idea becomes clear. Move the focus as well; shifting it from the real screen to the real thing tells a story with no words.
 - Judge every third frame as a moving picture before rendering the rest. Too slow is the usual fault: `PACE=1.3` quickens cameras and `ease`, while anything timed with `sec(f)` keeps its true speed.
 
 ## Tools for matter
 
-`blender/matter.py`: wear on edges (`S.edge()`), dirt in folds (`S.hollow()`), brushed shine (`brushed`), light in and through thin things (`under`, `through`), paint (`lacquer`), a road (`tarmac`), the color of distance (`air`), blocks and skins without a hard corner (`form`, `skinned`), a real badge (`badge`). What each kind of thing needs to stop looking like a toy: `things.md`.
+`blender/matter.py`: wear on edges (`S.edge()`), dirt in folds (`S.hollow()`), brushed shine (`brushed`), light in and through thin things (`under`, `through`), paint (`lacquer`), one sheet of glass (`pane`), a road (`tarmac`), the color of distance (`air`), blocks and skins without a hard corner (`form`, `skinned`), a real badge (`badge`). What each kind of thing needs to stop looking like a toy: `things.md`.
 
 Two layers that nearly touch flicker in small blocks: leave four tenths of a millimeter between them. Things that shine by themselves keep their color up to a strength of about 5; above 10 they burn to white.
 
@@ -99,9 +99,25 @@ Two engines draw the same scene file. Start with the quick one; most shots never
 | How | the graphics chip draws the frame at once | follows light ray by ray |
 | Cost at full size on a small computer | a few seconds a frame, a third of the memory | several to many times longer |
 | Weak at | light that bounces, light through thin or clear things, reflections of what is out of the picture | time |
-| Use for | every moving shot, and the whole motion as a small preview first | a hero still, or a shot whose subject is glass or bounced light |
+| Use for | rooms, products, places with few clear things; and always the first small preview | everything whose subject is paint, water, glass, skin, fire or daylight; whole films too, with the settings below |
 
-What the quick engine must be told, each in the showcase scenes (`QUICK` is true when it draws):
+### A whole film, ray traced, on a small computer
+
+It can be done: 1,374 ray traced pictures at 1920x1080, with a car, a town, water and an explosion, took just under eleven hours on a laptop with 8 GB, about 28 seconds a picture. (The 366 pictures of the same film that were made of lines came out of the browser in minutes.) What made that possible, in the order of what it saved:
+
+1. **Few rays and a good noise cleaner.** `render.json`: `{"*": {"engine": "cycles", "rays": "real"}, "blast": {"rays": "fire"}, "splash": {"rays": "water"}}`. `real` is 11 rays a pixel; held against 80 rays, a test picture was one step in 255 away. The cleaner also looks at the clean color and the slope of every surface (`CLEAN=ACCURATE`), so texture stays. What it does eat is weak texture: make stones and grain a little stronger than you think.
+2. **`quick()` before `go()`** leaves out work nobody can see: small glowing things no longer count as lamps, the sky is drawn once and not for every ray, relief in layers becomes one, a hundred puffs of smoke become one box, five bounces instead of seven.
+3. **Haze as a color, not as a volume.** `air()` turns far things into the color of the air. A real volume over a landscape costs more than everything else together. Keep real volumes for smoke and fire (`thin_air`).
+4. **Light that has a way out.** Every closed glass costs a skin each way. A window is one sheet (`pane`), not a box. Only the shot with drops at the lens gets ten bounces (`"rays": "water"`).
+5. **One Blender at a time,** and nothing kept between pictures: on 8 GB the second one halves the speed of both.
+
+Before the night: one picture of **every** shot at full size, its seconds written down, times its length. The slowest shot decides the evening. The first pictures of each shot are looked at while the rest draws, and `check` finds the picture the cleaner missed.
+
+What the ray engine gives for nothing, and the quick one has to be told: light under a car from a sunny road, the red of the paint on the ground beside it, the sky in a wet road, true shadows of clear things. What it does not give here: rings of light thrown by glass and water (switched off, they are noise at 11 rays). Paint them with a lamp.
+
+### What the quick engine must be told
+
+Each of these stands in the showcase scenes (`QUICK` is true when it draws):
 
 - **What shiny things see behind the lens**: `probe(place, reach)` near them, `mirror(place, width, depth)` on still water or a polished floor.
 - **Light that has bounced**: a weak wide light where the bounce leaves (under a lampshade, by a sunlit wall). If its middle sits inside an object, switch its shadow off, or that object blocks all of it.

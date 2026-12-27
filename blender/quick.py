@@ -114,6 +114,6 @@ def quick(on=None):
     if 'r' in on: said.append(f'{one_relief()} layers of relief joined')
     if 'v' in on and not os.environ.get('LOOK'): said.append(f'{one_smoke()} puffs in one box')
     if 'm' in on: c.adaptive_min_samples = 5
-    if 'b' in on: c.max_bounces = 5; c.diffuse_bounces = 2
+    if 'b' in on and 'BOUNCES' not in os.environ: c.max_bounces = 5; c.diffuse_bounces = 2
     if 'i' in on: s.world.cycles.sampling_method = 'MANUAL'; s.world.cycles.sample_map_resolution = 1024
     print(f'QUICK {on}: ' + ', '.join(said) + f', {time.time() - t:.1f} s', flush=True)

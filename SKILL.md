@@ -53,7 +53,7 @@ One sentence is enough. Do not send a questionnaire. Decide, say what you decide
 | 8 **Sound** | A new score on the same clock, a cause for every sound. `references/sound.md` | the voice stands clear in every shot; -14 LUFS, peaks under -1 |
 | 9 **Small film** | `render_film.py draft`: every picture, moving, in minutes. Settle the story and the movement there (`references/drafts.md`). Then `small`, then `check small` | the person has seen the whole film with its sound and said yes |
 | 10 **Full film** | Say how long it takes and how much disk it needs. The list "Before the night" in `references/drafts.md`, then `render_film.py full`, or `film_night.sh` | `master_check.py` and `flicker.py` pass, and you have looked at `render_film.py sheet full` |
-| 11 **Texts** | Titles, description, captions, a thumbnail. `references/workflow.md`, step 9 | `post_check.py` passes |
+| 11 **Posting** | One promise in the thumbnail, the title and the first seconds. Three titles, three thumbnails of three different ideas, a description, a caption for each site. `references/posting.md` | `thumb.py` and `post_check.py` pass, and the person has picked |
 | 12 **Remember** | `film_memory.py add plan.json --stills ...`; a line in `references/traps.md` for what went wrong | the next film cannot be this one |
 
 `references/workflow.md` walks steps 3 to 12 in detail. `references/roles.md` says who should do what when you can start other agents; if you cannot, do the hook test and the criticism as a separate pass, from the pictures alone.
@@ -103,6 +103,7 @@ These ten decide it. They hold for every model and every budget.
 | `references/things.md` | cars, animals, people, water, fire: what makes each one real |
 | `references/drafts.md` `browser/` | the whole film moving in two minutes; what to check before a long render |
 | `references/voices.md` `references/sound.md` | narrators, cloning, scores, mixing |
+| `references/posting.md` | titles, thumbnails, descriptions, captions, the day it goes out, what the numbers say |
 | `references/workflow.md` `references/roles.md` `references/traps.md` | the whole road, the crew, the holes in it |
 | `showcase/` | eight clips in eight styles, with their full source |
 | `template/film/` | what `new_film.py` copies |

@@ -21,7 +21,7 @@ Each step ends with something the person can see or hear. The dear steps come la
 | 7. Draft | `out/draft/film.mov` | the whole film moving, minutes after the scenes are written | `scripts/render_film.py draft` |
 | 7. Small film | `out/small/film.mov` | the whole film, small, with sound | `scripts/render_film.py small` |
 | 8. Full film | `out/full/film.mov` | how long it takes, then the film | `scripts/render_film.py full` |
-| 9. Posts | `out/posts.md` | titles, description, chapters, captions, credits, ready to paste | `scripts/post_check.py` |
+| 9. Posts | `out/posts.md`, `out/thumb-*.jpg` | titles, thumbnails, description, chapters, captions, credits, ready to paste | `scripts/post_check.py`, `scripts/thumb.py` |
 | 10. Memory | the film's traits, its lessons, its source | what was kept | `scripts/film_memory.py add` |
 
 ## 1. The release, and only what is true in it
@@ -154,31 +154,19 @@ only after the file has passed and has been handed over.
 
 ## 9. The texts that go out with it
 
-Write them while the full film draws: the words and the cuts are settled by then. One file, `out/posts.md`, a part a
-site, so that the person only copies. Nobody posts for them.
+Write them while the full film draws: the words and the cuts are settled by then. One file, `out/posts.md`, a part a site, so that the person only copies. Nobody posts for them.
+`references/posting.md` is the whole craft: the promise, titles, thumbnails, the description, captions, the day itself and what the numbers say afterwards. In short:
 
-- **The first line is the film's own question,** not the product's name: it stands beside the picture, and it is all
-  most people read. Then one sentence that says what the product is, for somebody who has never heard of it.
-- **Say only what `truth.md` allows,** in the film's own words. What is new first, then what it always did, then what
-  it costs and where it runs, then the links, written out in full.
-- **Two or three titles to choose from,** each a different promise: the idea, the film's hook, the plain fact.
-- **Chapters from the cuts.** `post_check.py starts` prints where every shot begins. A site takes chapters only when the
-  first is at 0:00, there are three or more and each lasts ten seconds, so join shots under what they are about. The
-  last ones may not give the ending away.
-- **Each site its own text.** A caption cannot hold a link that can be clicked, so it tells the story and points to the
-  profile; a post with links can be shorter and more useful. Few hashtags, all true: five on a caption.
-- **Credits that a license asks for** go into every one of them, with the name, the license and "changed for this
-  film" ("adapted" where room is short). The long description also says that data on the screens is invented.
-- **One question for the first comment** that sends people back into the film.
-- **What it needs stands beside what it costs.** "Free" is only true with the sentence that says what somebody must already have.
-- **A thumbnail is its own picture,** not a frame of the film. Take a scene that is already built, go closer with the
-  lens, take away what is behind the words, turn the background down, and draw one careful picture (seconds, not hours). One object, one light that tells the story, two or three words in very large
-  letters on the quiet side, one of them in a color of the object. The words add to the title and never repeat it, and
-  cannot be read as something bad about the product. Look at it as wide as a stamp, 168 dots, before showing it, keep the
-  lower right corner free for the running time, and show three or four different ideas, not one idea in four colors.
+- **Say only what `truth.md` allows,** in the film's own words, and say what it needs beside what it costs.
+- **Chapters from the cuts.** `post_check.py starts` prints where every shot begins. A site takes chapters only when the first is at 0:00, there are three or more and each lasts
+  ten seconds, so join shots under what they are about. The last ones may not give the ending away.
+- **Credits that a license asks for** go into every one of them, with the name, the license and "changed for this film" ("adapted" where room is short). The long description
+  also says that data on the screens is invented.
 
 ```
-python3 scripts/post_check.py out/posts.md      lengths, chapters on real cuts, links, signs a site refuses
+python3 scripts/post_check.py new > out/posts.md        every part, to fill in
+python3 scripts/thumb.py make still.png "THREE WORDS" out/thumb-a.jpg
+python3 scripts/post_check.py out/posts.md              lengths, chapters on real cuts, links, repeated words, signs a site refuses
 ```
 
 After a change to the cut, run it again: chapters move with the cut and nobody notices.

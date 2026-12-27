@@ -5,8 +5,8 @@
   cd <film folder>
   python3 <skill>/scripts/render_film.py draft [shots ...]   (named shots anew) every picture of the film, moving, in a minute or two: Blender hands
                                                              each scene over once, a hidden browser draws it (browser/). Light,
-                                                             shadow, color and movement are true; fire, smoke, patterns inside a
-                                                             material and the lens's blur are missing. Judge the story, the cuts
+                                                             shadow, color, painted patterns and movement are true; fire, smoke,
+                                                             relief and the lens's blur are missing. Judge the story, the cuts
                                                              and every movement here
   python3 <skill>/scripts/render_film.py glance              the whole film tiny, joined with its sound: every fourth
                                                              picture first, for the story and the rhythm, then every second
@@ -34,6 +34,8 @@ says so, and only they, are drawn again with more.
   GPU_MAX=90      the graphics chip works at most nine tenths of the time and rests longer when a Mac says it is hot:
                   for a render through the night. The time grows with it
 render.json, if there is one, sets single shots: {"glass": {"spp": 32}, "hall": {"pool": 1024}, "fire": {"engine": "cycles"}}
+"*" sets all of them: {"*": {"engine": "cycles", "rays": "real"}, "blast": {"rays": "fire"}}. rays is a tested set for a film whose every picture is
+ray traced on a small computer: real, water (many clear skins), fire, smoke, flat (clay, heat). Put quick() before go() in the scenes. references/realism.md
 "engine": "browser" is for the shots made of lines (LOOK=lines or print in the scene): sharper there than in Blender, and twenty times quicker
 look.txt, if there is one, is laid over the pictures when they are joined: its first line is an ffmpeg filter in full
 color ({w} and {h} stand for the size), its second, if any, comes last (film grain belongs there)
@@ -44,6 +46,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 from plan_render import find_blender, at_once
 BAD = re.compile(r'^Traceback|^Error|Error: |Shadow buffer full', re.M); POOLS = 'frames/full/pools.json'; FULL = 'Shadow buffer full'; running = set(); lock = threading.Lock(); stop = threading.Event()
 
+RAYS = dict(real=dict(SPP='11', NOISE='.11', VSTEP='5', VMAX='100'), water=dict(SPP='11', NOISE='.11', BOUNCES='10', THROUGH='8'), fire=dict(SPP='10', NOISE='.13', VSTEP='5', VMAX='100'), smoke=dict(SPP='10', NOISE='.14', VSTEP='6', VMAX='80'), flat=dict(SPP='14', NOISE='.05'))
 def cut(): return json.load(open('cut.json'))
 def shape(size):
     """The size of the pictures: what cut.json asks for (Clock(size='1080x1920') for a phone), or RES; small and glance keep its shape."""
@@ -52,7 +55,7 @@ def shape(size):
 def have(size, name): return {int(f[:5]) for f in os.listdir(f'frames/{size}/{name}') if re.fullmatch(r'\d{5}\.png', f)} if os.path.isdir(f'frames/{size}/{name}') else set()
 def total_have(size, shots, step=1): return sum(len(have(size, n) & set(range(1, f + 1, step))) for n, f in shots)
 def settings(name):
-    own = json.load(open('render.json')).get(name, {}) if os.path.exists('render.json') else {}; found = json.load(open(POOLS)).get(name, 512) if os.path.exists(POOLS) else 512
+    own = json.load(open('render.json')) if os.path.exists('render.json') else {}; own = {**own.get('*', {}), **own.get(name, {})}; found = json.load(open(POOLS)).get(name, 512) if os.path.exists(POOLS) else 512
     return {**own, 'pool': max(own.get('pool', 512), found)}
 def more(pool): return next((p for p in (512, 1024, 1536, 2048) if p > pool), None)          # the sizes Blender knows
 def give(name, pool): p = json.load(open(POOLS)) if os.path.exists(POOLS) else {}; p[name] = pool; json.dump(p, open(POOLS, 'w'))
@@ -70,7 +73,7 @@ def draw(size, name, first, last, step, tag=''):
     own = settings(name)
     if size == 'draft' or own.get('engine') == 'browser': return hand(size, name, first, last, step, tag)
     d = f'frames/{size}/{name}'; os.makedirs(d, exist_ok=True); os.makedirs(f'frames/{size}/log', exist_ok=True); log = f'frames/{size}/log/{name}{tag}.log'
-    env = dict(os.environ, KIT=os.path.join(HERE, '..', 'blender'), SKILL=os.path.join(HERE, '..'), ENGINE=str(own.get('engine', os.environ.get('ENGINE', 'eevee'))), RES=shape(size), SPP=os.environ.get('SPP', '3') if size == 'glance' else str(own.get('spp', os.environ.get('SPP', '8'))), POOL=str(own.get('pool', 512)), OUT=d)
+    env = dict(os.environ, KIT=os.path.join(HERE, '..', 'blender'), SKILL=os.path.join(HERE, '..'), ENGINE=str(own.get('engine', os.environ.get('ENGINE', 'eevee'))), RES=shape(size), POOL=str(own.get('pool', 512)), OUT=d); rays = RAYS.get(own.get('rays'), {}); env.update({k: os.environ.get(k, v) for k, v in rays.items()}); env['SPP'] = os.environ.get('SPP', '3') if size == 'glance' else str(own.get('spp', os.environ.get('SPP', rays.get('SPP', '8'))))
     cmd = [find_blender(), '-b', '--factory-startup', '--python', f'scenes/{name}.py', '--', 'frames', str(first), str(last), str(step)]
     with open(log, 'w') as f:
         p = subprocess.Popen(cmd if os.name == 'nt' else ['nice', '-n', '5'] + cmd, stdout=f, stderr=subprocess.STDOUT, env=env)
