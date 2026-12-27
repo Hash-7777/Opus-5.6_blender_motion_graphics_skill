@@ -6,6 +6,8 @@ frames/
 stills/
 films/
 out/
+cache/
+sim/
 *.npy
 render.log
 *.part.png

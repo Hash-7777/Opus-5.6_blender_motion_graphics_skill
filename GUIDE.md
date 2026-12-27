@@ -20,6 +20,7 @@ git clone https://github.com/Hash-7777/Opus-5.6_blender_motion_graphics_skill.gi
 | Blender 5 or newer | about 1 GB | free, from blender.org |
 | ffmpeg | about 100 MB | free |
 | Python with numpy, scipy, pillow | about 200 MB | free |
+| A browser built on Chromium | you probably have one | for the quick moving sketch; without it a slower one is drawn |
 | A voice engine | 0.4 to 6 GB | only if you want a narrator |
 
 An ordinary laptop is enough. All eight showcase clips were made on a small one with 8 GB of memory and no separate graphics card. Your agent has to ask before it installs anything.
@@ -42,7 +43,7 @@ What helps, if you have it: your logo file, real screenshots, one true thing nob
 |---|---|
 | three stills of three different films | point at one |
 | the words, and two or three voices if there is a narrator | say what you would never say |
-| the whole film, small, with its sound | **this is the moment to be picky**: name the second |
+| a moving sketch of the whole film, then the film small, with its sound | **this is the moment to be picky**: name the second |
 | a time and a size for the full film | say yes, keep the charger in and the lid open |
 | the film, a thumbnail, and texts to post | post it yourself; the skill never posts for you |
 
@@ -84,7 +85,7 @@ Everything you say about taste is written into the skill's notes, so the second 
 
 **Can I use the films commercially?** Yes. The skill is MIT and Blender puts no conditions on what you make with it. If a film uses a font, a photo or a voice engine with its own license, that license applies to that part.
 
-**Does it cost anything?** The tools are free. Your agent may cost what it always costs.
+**Does it cost anything?** The skill and its tools are free, and nothing is charged for each video. You need an agent, and that costs what it always costs: Opus needs a Claude plan that includes it.
 
 **Which agent is best?** One that can look at pictures. The better it sees, the better the film.
 

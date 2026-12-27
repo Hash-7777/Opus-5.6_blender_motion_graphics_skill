@@ -46,6 +46,7 @@ def main():
     add('Python parts', 'missing' if gone else 'ok', 'missing ' + ', '.join(gone) if gone else 'numpy, scipy, pillow', HOW['python'][OS] if gone else '')
     ff = all(shutil.which(x) for x in ('ffmpeg', 'ffprobe')); add('ffmpeg', 'ok' if ff else 'missing', 'sound, joining, checking', '' if ff else HOW['ffmpeg'][OS])
     b, ver = blender(); good = bool(b and ver and ver >= (5, 0)); add('Blender', 'ok' if good else 'missing', f'{ver[0]}.{ver[1]} at {b}' if b and ver else 'not found', '' if good else HOW['blender'][OS] + ('        5.0 or newer is needed' if b else ''))
+    sys.path.insert(0, os.path.join(HERE, '..', 'browser')); from shoot import find; w = find(); add('Browser', 'ok' if w else 'optional', 'for the quick draft and for shots made of lines' if w else 'none of the Chromium family found: no quick draft, use render_film.py glance', '' if w else 'any browser built on Chromium will do; or BROWSER=/path/to/it')
     free = shutil.disk_usage(os.getcwd()).free / 1e9; add('Disk', 'ok' if free > 10 else 'note', f'{free:.0f} GB free; a two-minute film needs 7 (1080p) to 17 GB (1440p) while it is drawn')
     m = memory(); m and add('Memory', 'ok' if m >= 7.5 else 'note', f'{m:.0f} GB' + ('' if m >= 12 else '; enough, one thing at a time: never a voice beside a render'))
     apple = OS == 'mac' and platform.machine() == 'arm64'; f, k, c = (os.environ.get(x, '') for x in ('FILM_VOICES_DIR', 'KOKORO_DIR', 'CHATTERBOX_DIR'))

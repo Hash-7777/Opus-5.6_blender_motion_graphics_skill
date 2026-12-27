@@ -3,13 +3,18 @@
 """Draws a whole film of Blender shots, joins it with its sound and looks for faults.
 
   cd <film folder>
+  python3 <skill>/scripts/render_film.py draft [shots ...]   (named shots anew) every picture of the film, moving, in a minute or two: Blender hands
+                                                             each scene over once, a hidden browser draws it (browser/). Light,
+                                                             shadow, color and movement are true; fire, smoke, patterns inside a
+                                                             material and the lens's blur are missing. Judge the story, the cuts
+                                                             and every movement here
   python3 <skill>/scripts/render_film.py glance              the whole film tiny, joined with its sound: every fourth
                                                              picture first, for the story and the rhythm, then every second
   python3 <skill>/scripts/render_film.py small [shots ...]   the whole film small: every other picture first, so the
                                                              movement can be judged at once, then the ones between
   python3 <skill>/scripts/render_film.py full                the whole film at full size
-  python3 <skill>/scripts/render_film.py join glance|small|full  pictures and sound/film.wav into out/<size>/film.mov
-  python3 <skill>/scripts/render_film.py check small|full    missing pictures, single faulty pictures, bad log lines
+  python3 <skill>/scripts/render_film.py join draft|glance|small|full  pictures and sound/film.wav into out/<size>/film.mov
+  python3 <skill>/scripts/render_film.py check draft|small|full  missing pictures, single faulty pictures, bad log lines
   python3 <skill>/scripts/render_film.py sheet small|full    two moments of every shot on a few pages, to look through;
                                                              with full also pieces of the edges at their true size
   python3 <skill>/scripts/render_film.py redraw full coin:41,42 mark:7      draws only these pictures again
@@ -28,7 +33,8 @@ says so, and only they, are drawn again with more.
   LANES=1         one picture at a time; without it the script measures and chooses
   GPU_MAX=90      the graphics chip works at most nine tenths of the time and rests longer when a Mac says it is hot:
                   for a render through the night. The time grows with it
-render.json, if there is one, sets single shots: {"glass": {"spp": 32}, "hall": {"pool": 1024}}
+render.json, if there is one, sets single shots: {"glass": {"spp": 32}, "hall": {"pool": 1024}, "fire": {"engine": "cycles"}}
+"engine": "browser" is for the shots made of lines (LOOK=lines or print in the scene): sharper there than in Blender, and twenty times quicker
 look.txt, if there is one, is laid over the pictures when they are joined: its first line is an ffmpeg filter in full
 color ({w} and {h} stand for the size), its second, if any, comes last (film grain belongs there)
 """
@@ -42,7 +48,7 @@ def cut(): return json.load(open('cut.json'))
 def shape(size):
     """The size of the pictures: what cut.json asks for (Clock(size='1080x1920') for a phone), or RES; small and glance keep its shape."""
     if size == 'full' or (size == 'glance' and 'RES' in os.environ): return os.environ.get('RES') or cut().get('size', '1920x1080')
-    w, h = map(int, cut().get('size', '1920x1080').split('x')); k = (640 if size == 'small' else 480) / max(w, h); return f'{round(w * k / 2) * 2}x{round(h * k / 2) * 2}'
+    w, h = map(int, cut().get('size', '1920x1080').split('x')); k = {'small': 640, 'draft': 1280}.get(size, 480) / max(w, h); return f'{round(w * k / 2) * 2}x{round(h * k / 2) * 2}'
 def have(size, name): return {int(f[:5]) for f in os.listdir(f'frames/{size}/{name}') if re.fullmatch(r'\d{5}\.png', f)} if os.path.isdir(f'frames/{size}/{name}') else set()
 def total_have(size, shots, step=1): return sum(len(have(size, n) & set(range(1, f + 1, step))) for n, f in shots)
 def settings(name):
@@ -61,8 +67,10 @@ def starved(text):
 def draw(size, name, first, last, step, tag=''):
     """One Blender for a row of pictures of one shot. Returns the text it printed."""
     if stop.is_set(): return ''
-    own = settings(name); d = f'frames/{size}/{name}'; os.makedirs(d, exist_ok=True); os.makedirs(f'frames/{size}/log', exist_ok=True); log = f'frames/{size}/log/{name}{tag}.log'
-    env = dict(os.environ, KIT=os.path.join(HERE, '..', 'blender'), SKILL=os.path.join(HERE, '..'), ENGINE=os.environ.get('ENGINE', 'eevee'), RES=shape(size), SPP=os.environ.get('SPP', '3') if size == 'glance' else str(own.get('spp', os.environ.get('SPP', '8'))), POOL=str(own.get('pool', 512)), OUT=d)
+    own = settings(name)
+    if size == 'draft' or own.get('engine') == 'browser': return hand(size, name, first, last, step, tag)
+    d = f'frames/{size}/{name}'; os.makedirs(d, exist_ok=True); os.makedirs(f'frames/{size}/log', exist_ok=True); log = f'frames/{size}/log/{name}{tag}.log'
+    env = dict(os.environ, KIT=os.path.join(HERE, '..', 'blender'), SKILL=os.path.join(HERE, '..'), ENGINE=str(own.get('engine', os.environ.get('ENGINE', 'eevee'))), RES=shape(size), SPP=os.environ.get('SPP', '3') if size == 'glance' else str(own.get('spp', os.environ.get('SPP', '8'))), POOL=str(own.get('pool', 512)), OUT=d)
     cmd = [find_blender(), '-b', '--factory-startup', '--python', f'scenes/{name}.py', '--', 'frames', str(first), str(last), str(step)]
     with open(log, 'w') as f:
         p = subprocess.Popen(cmd if os.name == 'nt' else ['nice', '-n', '5'] + cmd, stdout=f, stderr=subprocess.STDOUT, env=env)
@@ -70,6 +78,21 @@ def draw(size, name, first, last, step, tag=''):
         p.wait()
         with lock: running.discard(p)
     return open(log, errors='replace').read()
+def hand(size, name, first, last, step, tag=''):
+    """The same for the browser: Blender hands the shot over, the browser draws what is missing of it."""
+    import tempfile; sys.path.insert(0, os.path.join(HERE, '..', 'browser')); from shoot import shoot
+    d = f'frames/{size}/{name}'; os.makedirs(f'frames/{size}/log', exist_ok=True); log = f'frames/{size}/log/{name}{tag}.log'; left = [f for f in range(first, last + 1, step) if f not in have(size, name)]; out = []
+    if not left: return ''
+    with tempfile.TemporaryDirectory(prefix='hand-') as t:
+        p = subprocess.Popen([find_blender(), '-b', '--factory-startup', '--python', f'scenes/{name}.py', '--', 'frames', str(left[0]), str(left[-1]), str(step)], stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, errors='replace', env=dict(os.environ, KIT=os.path.join(HERE, '..', 'blender'), SKILL=os.path.join(HERE, '..'), RES=shape(size), HANDOVER=t))
+        with lock: running.add(p)
+        out.append(p.communicate()[0])
+        with lock: running.discard(p)
+        if os.path.exists(f'{t}/scene.json') and not stop.is_set():
+            w, h = shape(size).split('x'); look = (re.findall(r'^LOOK (\w+)', out[0], re.M) or ['draft'])[-1]
+            def say(m): m = m.strip(); g = re.match(r'DREW (\d+) ([\d.]+)', m); out.append(f'SHOT {name} frame {g[1]}: {g[2]} s' if g else ('Error: ' if m.startswith(('!', 'page: ')) and 'rror' in m else '') + m)
+            shoot(t, d, f'w={w}&h={h}&look={look}&frames=' + ','.join(map(str, left)), say=say)
+    text = '\n'.join(out); open(log, 'w').write(text); return text
 def took(text): t = [float(x) for x in re.findall(r'^SHOT .*: ([\d.]+) s', text, re.M)]; return t[1:] or t          # the first one also prepares the materials
 
 def bar(done, whole, t0, before, note=''):
@@ -107,6 +130,19 @@ def glance():
         if stop.is_set(): return
         if lack(): sys.exit(f'could not be drawn: {", ".join(n for n, _ in lack())} (frames/glance/log)')
         join('glance')
+
+def draft(names):
+    """One shot after the other: the hand-over is Blender's work, the drawing the browser's, and each fills the computer for a moment."""
+    from importlib import import_module; sys.path.insert(0, os.path.join(HERE, '..', 'browser'))
+    if not import_module('shoot').find(): sys.exit('the draft needs a browser of the Chromium family (or BROWSER=/path/to/it); without one: render_film.py glance')
+    shots = [(s['name'], s['frames']) for s in cut()['shots'] if not names or s['name'] in names]
+    if names: [os.remove(f'frames/draft/{n}/{k:05d}.png') for n, _ in shots for k in have('draft', n)]          # named shots are drawn anew: their scenes have changed
+    work('draft', [(n, 1, f, 1) for n, f in shots if len(have('draft', n) & set(range(1, f + 1))) < f], shots, 1)
+    lack = [n for n, f in shots if set(range(1, f + 1)) - have('draft', n)]
+    if stop.is_set(): return
+    if lack: sys.exit(f'could not be drawn: {", ".join(lack)} (frames/draft/log)')
+    for n, _ in shots: [print(f'{n}: {m}') for m in re.findall(r'; ((?:not shown|stands still in the draft): .*)', open(f'frames/draft/log/{n}.log', errors='replace').read())] if os.path.exists(f'frames/draft/log/{n}.log') else None
+    if not names: join('draft')
 
 def small(names):
     shots = [(s['name'], s['frames']) for s in cut()['shots'] if not names or s['name'] in names]; order = sorted(shots, key=lambda s: -s[1]); lanes = int(os.environ.get('LANES') or at_once('eevee'))
@@ -161,9 +197,17 @@ def mend(shots):
 def lone(size, name, frames):
     """Pictures unlike what stands before and after them while those two agree: one or two faulty pictures in a row, never a movement."""
     import numpy as np; from PIL import Image
-    def gray(k): p = f'frames/{size}/{name}/{k:05d}.png'; return np.asarray(Image.open(p).convert('L').resize((160, 90)), np.float32) if os.path.exists(p) else None
-    with ThreadPoolExecutor(4) as many: A = list(many.map(gray, range(1, frames + 1)))
-    out = set()
+    def gray(k):
+        p = f'frames/{size}/{name}/{k:05d}.png'
+        if not os.path.exists(p): return None, 0
+        try: im = Image.open(p).convert('L')
+        except (OSError, SyntaxError): return None, -1          # half a file
+        y = np.asarray(im.resize((960, 540), Image.BOX) if im.width > 960 else im, np.float32); return np.asarray(im.resize((160, 90)), np.float32), float(np.percentile(np.abs(4 * y[1:-1, 1:-1] - y[:-2, 1:-1] - y[2:, 1:-1] - y[1:-1, :-2] - y[1:-1, 2:]), 60))
+    with ThreadPoolExecutor(4) as many: A, G = zip(*many.map(gray, range(1, frames + 1)))
+    out = {i + 1 for i, g in enumerate(G) if g < 0}
+    for i, g in enumerate(G):          # grain the noise cleaner left in one picture and not in its neighbors
+        near = [q for q in G[max(0, i - 3):i] + G[i + 1:i + 4] if q > 0]
+        if len(near) > 2 and g > 2.2 * float(np.median(near)) + 1: out.add(i + 1)
     for w in (1, 2):
         for i in range(1, len(A) - w):
             a, b, c = A[i - 1], A[i], A[i + w]
@@ -222,7 +266,7 @@ def halt(*_):
     stop.set()
     with lock: [p.terminate() for p in running]          # only the Blenders this script started
 def main():
-    if len(sys.argv) < 2 or sys.argv[1] not in ('glance', 'small', 'full', 'join', 'check', 'sheet', 'redraw'): sys.exit(__doc__)
+    if len(sys.argv) < 2 or sys.argv[1] not in ('draft', 'glance', 'small', 'full', 'join', 'check', 'sheet', 'redraw'): sys.exit(__doc__)
     if not os.path.exists('cut.json'): sys.exit('no cut.json here: run cut.py first (scripts/film_clock.py)')
     verb, rest = sys.argv[1], sys.argv[2:]
     if verb == 'check': sys.exit(check(rest[0] if rest else 'small'))
@@ -233,6 +277,7 @@ def main():
     awake = subprocess.Popen(['caffeinate', '-i', '-w', str(os.getpid())]) if sys.platform == 'darwin' else None          # the computer stays awake only as long as this runs
     if verb == 'redraw': redraw(rest[0], rest[1:])
     elif verb == 'glance': glance()
+    elif verb == 'draft': draft(rest)
     elif verb == 'small': small(rest)
     else: full()
     if stop.is_set(): print('stopped; the same command goes on from here'); sys.exit(130)          # not a success: a script that calls this must stop too

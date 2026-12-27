@@ -30,6 +30,12 @@ In the order that matters. A shot that looks computer-made is nearly always fail
 - One camera move with a purpose: it ends where the idea becomes clear. Move the focus as well; shifting it from the real screen to the real thing tells a story with no words.
 - Judge every third frame as a moving picture before rendering the rest. Too slow is the usual fault: `PACE=1.3` quickens cameras and `ease`, while anything timed with `sec(f)` keeps its true speed.
 
+## Tools for matter
+
+`blender/matter.py`: wear on edges (`S.edge()`), dirt in folds (`S.hollow()`), brushed shine (`brushed`), light in and through thin things (`under`, `through`), paint (`lacquer`), a road (`tarmac`), the color of distance (`air`), blocks and skins without a hard corner (`form`, `skinned`), a real badge (`badge`). What each kind of thing needs to stop looking like a toy: `things.md`.
+
+Two layers that nearly touch flicker in small blocks: leave four tenths of a millimeter between them. Things that shine by themselves keep their color up to a strength of about 5; above 10 they burn to white.
+
 ## Look, object, fix
 
 Render three frames (start, middle, end) at half size and few rays. Look at them as a photographer would and write the objections down. Before any long render look at one frame of every shot at full size too: thin letters, grain on dark metal and a glare behind a label show only there. Typical ones, with the fix:
@@ -77,6 +83,8 @@ It breathes: a few slow sines on place and aim, a little more turn than travel, 
 ## Taken apart
 
 An exploded view is made of true parts, not of slices. Give each piece the way it would really go: bolts out of their plate and outward, rings and plates along the joint's axis, shells back along the arm, pads off the fingers, a coin into two faces and its rim. They leave in order, let go with a click, swing a little past their place and breathe; they come home last one first, faster and faster, and the smallest close at the end. The empty space between the pieces is what makes it readable: twice what looks right on paper (`showcase/watch/scene.py`).
+
+The order of the looks matters as much as the order of the parts: real, lines, open, close, gray, color (`motion.md`).
 
 ## The product's mark
 

@@ -14,6 +14,7 @@ scripts/render_shot.sh does these in order for several shots. Settings from the 
 RES=1920x1080  ENGINE=eevee (quick) or cycles (follows every ray)  DEVICE=cpu keeps cycles off the graphics chip
 SPP=auto (samples a pixel: what 'fit' found for this shot on this computer, else 8, or 96 for cycles; or a number)
 PACE=1 (1.3 plays every move 1.3 times quicker)  OUT=folder  and for cycles NOISE=0.02  BOUNCES=7
+LOOK=lines, print, clay or heat: the same shot as something else (looks.py)
 POOL=512 (megabytes for shadows in eevee: 1024, 1536, 2048; a log that says 'Shadow buffer full' needs the next one, or pictures
 get stripes on their walls or light through them)
 
@@ -98,8 +99,10 @@ def go(name, before=None):
     step-th frame first, so the motion can be judged before the rest is filled in."""
     s = bpy.context.scene; mode = ARGS[0] if ARGS else 'stills'
     if mode == 'fit': return fit(name, before, [int(x) for x in ARGS[1].split(',')])
+    if os.environ.get('LOOK') and not os.environ.get('HANDOVER'): __import__('looks').look_as(os.environ['LOOK'])          # the same shot in lines, print, clay or heat
     out = os.environ.get('OUT', os.path.join(FILM, 'stills' if mode == 'stills' else 'frames/' + name)); os.makedirs(out, exist_ok=True)
     todo = [int(x) for x in ARGS[1].split(',')] if mode == 'stills' else range(int(ARGS[1]), int(ARGS[2]) + 1, int(ARGS[3]) if len(ARGS) > 3 else 1)
+    if os.environ.get('HANDOVER'): return __import__('hand_over').hand(name, list(todo), before)          # the browser draws it: render_film.py draft
     plan = fitted(name) if os.environ.get('SPP', 'auto') == 'auto' else {}
     for f in todo:
         p = os.path.join(out, f'{name}-{f:04d}.png' if mode == 'stills' else f'{f:05d}.png')

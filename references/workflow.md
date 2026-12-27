@@ -18,6 +18,7 @@ Each step ends with something the person can see or hear. The dear steps come la
 | 4. Clock | `cut.py`, `timing.json`, `cut.json` | the length, shot by shot | `scripts/film_clock.py` |
 | 5. World | one shared scene file, then a short file a shot | stills of the new shots | `references/realism.md` |
 | 6. Sound | `sound/film.wav` | the sound alone, to hear | `references/sound.md` |
+| 7. Draft | `out/draft/film.mov` | the whole film moving, minutes after the scenes are written | `scripts/render_film.py draft` |
 | 7. Small film | `out/small/film.mov` | the whole film, small, with sound | `scripts/render_film.py small` |
 | 8. Full film | `out/full/film.mov` | how long it takes, then the film | `scripts/render_film.py full` |
 | 9. Posts | `out/posts.md` | titles, description, chapters, captions, credits, ready to paste | `scripts/post_check.py` |
@@ -95,6 +96,8 @@ Score, cleaned voice, mix, one command after another. Then check it without ears
 
 ## 7. The small film
 
+`scripts/render_film.py draft` comes before everything else: every picture of the film, moving, with light and shadow, in a minute or two (`drafts.md`). The story, the rhythm and every movement are settled there, while a change still costs seconds. Then the small film below, drawn by Blender itself, for what the draft cannot show.
+
 In a hurry, `scripts/render_film.py glance` comes first: the whole film tiny and joined with its sound, a few pictures a second, then twice as many. It is enough to judge the story, the order, the rhythm and the cuts, not the movement or the surfaces. Say so when it is sent.
 
 ```
@@ -112,6 +115,8 @@ Its only allowed failure is its size. Small pictures are quicker two at a time, 
 and room on the disk, and ask what old pictures may go.
 
 ## 8. The full film
+
+First the list "Before the night" in `drafts.md`.
 
 ```
 python3 scripts/render_film.py full         stop it and start it again at any time
@@ -142,7 +147,9 @@ python3 scripts/master_check.py out/full/film.mov
   pages, and pieces of the edges at their true size on others, where stripes, dots and broken edges show. Listen by
   machine to the finished file once more.
 
-Then a new file name in the place the person asked for, one format unless they want more. The pictures are removed
+Then `python3 scripts/flicker.py out/full/film.mov`: more than three flashes a second can hurt people, and the usual cause is not a cut but dark things racing over white paper.
+
+Then a new file name in the place the person asked for (`scripts/deliver.sh` makes a MOV, an MP4 and a copy for a phone; a MOV that was only renamed can play without sound), one format unless they want more. The pictures are removed
 only after the file has passed and has been handed over.
 
 ## 9. The texts that go out with it
@@ -163,6 +170,7 @@ site, so that the person only copies. Nobody posts for them.
 - **Credits that a license asks for** go into every one of them, with the name, the license and "changed for this
   film" ("adapted" where room is short). The long description also says that data on the screens is invented.
 - **One question for the first comment** that sends people back into the film.
+- **What it needs stands beside what it costs.** "Free" is only true with the sentence that says what somebody must already have.
 - **A thumbnail is its own picture,** not a frame of the film. Take a scene that is already built, go closer with the
   lens, take away what is behind the words, turn the background down, and draw one careful picture (seconds, not hours). One object, one light that tells the story, two or three words in very large
   letters on the quiet side, one of them in a color of the object. The words add to the title and never repeat it, and

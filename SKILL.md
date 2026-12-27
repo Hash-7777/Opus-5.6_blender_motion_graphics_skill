@@ -47,11 +47,11 @@ One sentence is enough. Do not send a questionnaire. Decide, say what you decide
 | 3 **Ideas** | Twelve ideas, each with how likely another agent would propose it. Throw away the likely ones. Three survive that share nothing. `references/ideas.md` | three real stills, one of each film, and the person has pointed at one |
 | 4 **Hook** | Five first frames, judged by fresh eyes. `references/psychology.md` | the first picture already moves and raises a question the film answers |
 | 5 **Clock** | Words first, then `cut.py`. Every shot lasts as long as its words, every cut is on the beat | `python3 $SKILL/scripts/film_clock.py` finds nothing wrong |
-| 6 **World** | One place, built once in `scenes/place.py`; then a short file a shot. `references/realism.md`, `references/motion.md` | three stills of every shot looked at, objected to, fixed |
+| 6 **World** | One place, built once in `scenes/place.py`; then a short file a shot. `references/realism.md`, `references/things.md`, `references/motion.md` | three stills of every shot looked at, objected to, fixed |
 | 7 **Voice** | `references/voices.md`. Cloning only with the person's own yes on record | every line was heard back as written |
 | 8 **Sound** | A new score on the same clock, a cause for every sound. `references/sound.md` | the voice stands clear in every shot; -14 LUFS, peaks under -1 |
-| 9 **Small film** | `render_film.py glance`, then `small`, then `check small` | the person has seen the whole film with its sound and said yes |
-| 10 **Full film** | Say how long it takes and how much disk it needs. `render_film.py full`, or `film_night.sh` | `master_check.py` passes, and you have looked at `render_film.py sheet full` |
+| 9 **Small film** | `render_film.py draft`: every picture, moving, in minutes. Settle the story and the movement there (`references/drafts.md`). Then `small`, then `check small` | the person has seen the whole film with its sound and said yes |
+| 10 **Full film** | Say how long it takes and how much disk it needs. The list "Before the night" in `references/drafts.md`, then `render_film.py full`, or `film_night.sh` | `master_check.py` and `flicker.py` pass, and you have looked at `render_film.py sheet full` |
 | 11 **Texts** | Titles, description, captions, a thumbnail. `references/workflow.md`, step 9 | `post_check.py` passes |
 | 12 **Remember** | `film_memory.py add plan.json --stills ...`; a line in `references/traps.md` for what went wrong | the next film cannot be this one |
 
@@ -76,7 +76,8 @@ These ten decide it. They hold for every model and every budget.
 
 - Build in small steps: one object, one still, one look. Never write a whole scene blind.
 - Every value is a function of the frame (`bake`), so a picture is the same whenever it is drawn, and a loop can close on itself.
-- Previews at 640x360. The whole film small before anything is full size. Nothing expensive before a yes.
+- Previews at 640x360. The whole film as a draft, then small, before anything is full size. Nothing expensive before a yes, and never a second long render without a new one.
+- A second look before you hand anything over, as a critic: sky, contrast, reflections, shadows, contact, weight, anything that looks like plastic.
 - While a full render runs, change nothing in the film folder or the kit, and run no voice engine beside it.
 - Show progress on anything over a minute (`film_bar.py`, `shot_bar.sh`) and give an honest time.
 - Never overwrite a film that was delivered: a new version gets a new name.
@@ -98,6 +99,8 @@ These ten decide it. They hold for every model and every budget.
 | `references/kit.md` | the kit on one page: every call, and the patterns that work |
 | `references/ideas.md` `references/psychology.md` `references/brand.md` | what to show, why people stay, how it becomes theirs |
 | `references/realism.md` `references/motion.md` | pictures that look photographed, movement that feels alive |
+| `references/things.md` | cars, animals, people, water, fire: what makes each one real |
+| `references/drafts.md` `browser/` | the whole film moving in two minutes; what to check before a long render |
 | `references/voices.md` `references/sound.md` | narrators, cloning, scores, mixing |
 | `references/workflow.md` `references/roles.md` `references/traps.md` | the whole road, the crew, the holes in it |
 | `showcase/` | eight clips in eight styles, with their full source |

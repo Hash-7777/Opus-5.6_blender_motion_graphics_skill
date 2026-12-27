@@ -55,6 +55,28 @@ These come from decades of controlled studies on learning from pictures and word
 - The name with the peak, not only after it.
 - Say the promise at the start and again, shorter, at the end.
 
+## The last ten seconds
+
+The end is usually written last and cut to the beat instead of to the eye. What was learned by showing endings to people (Fair: one film, many rounds):
+
+- **Reading time, not beats.** Count it from the moment the words stand complete. Nine words need three seconds after that. A link needs three seconds of its own before anything joins it.
+- **The one thing you ask for gets the largest effect of the ending**, close up and alone in the picture, before the camera pulls back. A small burst in a corner afterward does not exist for the viewer.
+- **Ask once, for one thing.** A star, a visit, a sentence to type. Say what it does for them, or for others.
+- **Say what it costs, truthfully.** If the thing is free but something it needs is not, the film does not say "nothing to pay". It says what is free, and the text below says what is needed.
+- **A list becomes a small story.** A receipt, a bill, a set of features: go close, one line at a time, and let something happen to each on the next beat: a counter runs to zero, a stamp falls, a price is crossed out in pen. The marks stay on the paper, so the whole is richer when the lens pulls back.
+- **Name the pain, never the rival.** "No credits for each video" is remembered. A rival's name or colors are advertising for them, and a legal risk.
+- **A true, odd fact about the making** ("one small laptop, one night") is worth more than an adjective.
+- **An honest reason to watch again:** something small that is really there to be found.
+
+## The short, fast film
+
+For a feed, 30 to 90 seconds, one hard idea after the other.
+
+- The first cut comes before the third second; after that a new picture every one to three seconds, all on one grid of beats, with two or three long breaths where time slows down.
+- Every scene hands something to the next: a direction, a shape, a light, a sound. Three stories in a row need three handovers people can feel.
+- Change the look of one shot on the beat (lines, gray, heat) instead of making five shots. It says "look how this is made", which is what people who like such films want to see.
+- One stretch without music, with a single line typed out, resets the ear. The loudest moment comes right after it.
+
 ## Sound
 
 - Sound and picture that strike within a few hundredths of a second are felt as one event (Strong). Put contacts on the exact picture.

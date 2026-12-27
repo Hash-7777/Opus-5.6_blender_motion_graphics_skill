@@ -22,6 +22,7 @@ go('drop')
 
 ```
 stills 1,45,90      quick looks, into stills/          frames 1 90 3      every third picture, then "frames 1 90" for the rest
+render_film.py draft   the whole film moving, in a minute or two
 RES=640x360 SPP=8   a look                             RES=1920x1080 SPP=16   for real       POOL=1024   if the log says "Shadow buffer full"
 ```
 
@@ -59,6 +60,16 @@ RES=640x360 SPP=8   a look                             RES=1920x1080 SPP=16   fo
 | `fall(t, height, bounce)` `hits(height, bounce)` | where it is; when it strikes, for the sound |
 | `tell('drop', hits=hits(.25, .2))` | writes moments to `sound/drop.json`, so that the score strikes with the picture |
 | `rattle` `swing` `sway` `snap` `cup_waves` `ring` | a plate settling, a lamp swinging, a stem in wind, a magnet closing, coffee trembling, rings on water |
+
+| More, each `from <file> import ...` | |
+|---|---|
+| `alive`: `tempo([(1, 1.3), (30, .2), (60, 1.1)], 1)` `spring` `play` `phone` `pull` | time that runs fast and slow; loose parts that lag; a shape with every point given; a hand-held lens; moving focus |
+| `change`: `front = turn_into([cup], [bell], 12, 60)` | one thing becomes another, plate by plate |
+| `looks`: `look_as('lines')`, or `LOOK=lines` when drawing | the same shot in lines, print, clay or heat |
+| `matter`: `lacquer` `tarmac` `brushed` `through` `under` `air` `form` `skinned` `badge` | paint, road, brushed metal, thin and waxy things, distance, soft blocks and skins, a mark as a badge |
+| `water`: `spray(crown(place), clock, wet())` | drops by the hundred thousand (`ENGINE=cycles`) |
+| `fire`: `fire(place, moment, 'sim/blast')` `firelight` `puffs` | a solved fireball at any speed, its light, smoke left behind (`ENGINE=cycles`) |
+| `quick`: `quick()` just before `go()` | the same picture in less time, for `ENGINE=cycles` |
 
 ## Patterns worth knowing
 

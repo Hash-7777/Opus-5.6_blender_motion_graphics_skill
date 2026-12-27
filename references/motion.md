@@ -22,6 +22,18 @@ Pictures make people stop. Movement makes them stay. These numbers are starting 
 - Heavy things start slowly and are hard to stop. Light things start at once and are stopped by the air.
 - A crowd never moves together. Give each member a delay from its distance to the cause: the wave that runs through it is the movement (`showcase/pins`, `showcase/flat`).
 
+## A leap, a hit, a fall that people feel
+
+One slow speed from end to end looks like a slide. Let time itself run fast and slow (`tempo` in `blender/alive.py`): out of the ground a little faster than life (1.3), almost still at the top for half a second (.2), then the fall at full speed, head first. Show the whole arc inside one picture, burst, hang and fall; then a second lens for the landing. The drums stop while it hangs. Feed the same clock to the body, to its loose parts and to the water, and nothing comes apart. In bright sun a camera has a fast shutter: a blur of a fifth of a picture for slow motion, not a half.
+
+## One thing becomes another
+
+`turn_into` (`blender/change.py`). Nothing is faded and nothing melts. A front runs through both things: ahead of it the old one is whole, behind it the new one stands. The new thing's own skin, in small plates, starts on the old one, turns over and lands where it belongs, so nobody sees the finished thing take over. Slow time to a tenth while it happens, and let the landing run at full speed straight into the next shot, whose lens starts where this one ended.
+
+## Taken apart, on the beat
+
+People follow it when the looks come in this order: **the real thing, its lines, open, close, plain light on gray, color.** The lines (`look_as('lines')`) say "now you see inside", the gray gives the shape back, the color is the reward. Open slowly and close quickly. How the pieces go: `realism.md`, Taken apart.
+
 ## The camera is a person
 
 - One purpose a shot, and it ends where the idea becomes clear.
