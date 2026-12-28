@@ -4,57 +4,56 @@
 
 <h3 align="center">Text to 3D video, made in real Blender. You type, your agent makes the film.</h3>
 
-<p align="center">A free, open source skill that turns a sentence into a finished 3D video: launch films, explainers, trailers, logo animations and reels. Narrated in your own cloned voice, with its own music.</p>
+<p align="center">A free, open source skill that turns one sentence into a finished 3D video: launch films, explainers, trailers, logo animations and reels. Narrated in your own cloned voice, with its own music.</p>
 
 <p align="center">
-<a href="https://youtu.be/Xw0nJ5JlBZQ"><img src="assets/pills/watch.svg" alt="Watch the film" height="36"></a>
-<a href="#start-install-the-skill"><img src="assets/pills/start.svg" alt="Get it" height="36"></a>
-<a href="GUIDE.md"><img src="assets/pills/guide.svg" alt="First film in 5 minutes" height="36"></a>
-<a href="https://github.com/Hash-7777/Opus-5.6_blender_motion_graphics_skill"><img src="assets/pills/star.svg" alt="Star it" height="36"></a>
+<a href="https://youtu.be/Xw0nJ5JlBZQ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pills/watch-dark.svg"><img src="assets/pills/watch-light.svg" alt="Watch the film, 1:30"></picture></a>
+<a href="#start-install-the-skill"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pills/get-dark.svg"><img src="assets/pills/get-light.svg" alt="Get the skill, free"></picture></a>
+<a href="GUIDE.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pills/guide-dark.svg"><img src="assets/pills/guide-light.svg" alt="Your first film in 5 minutes"></picture></a>
+<a href="https://github.com/Hash-7777/Opus-5.6_blender_motion_graphics_skill"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pills/star-dark.svg"><img src="assets/pills/star-light.svg" alt="Star it"></picture></a>
 </p>
+
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/pills/mem-dark.svg"><img src="assets/pills/mem-light.svg" alt="8 GB laptop"></picture> &nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/pills/time-dark.svg"><img src="assets/pills/time-light.svg" alt="Drawn in under 12 hours"></picture> &nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/pills/cost-dark.svg"><img src="assets/pills/cost-light.svg" alt="$0 in video credits"></picture> &nbsp;
+<a href="LICENSE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pills/lic-dark.svg"><img src="assets/pills/lic-light.svg" alt="MIT license"></picture></a>
+</p>
+
+<br>
+
+## How it works: four steps from a sentence to a film
 
 <table>
 <tr>
-<td width="260" align="center" valign="top"><h3>8 GB</h3>of memory, one laptop</td>
-<td width="260" align="center" valign="top"><h3>Under 12 hours</h3>to draw the film</td>
-<td width="260" align="center" valign="top"><h3>$0</h3>in video credits</td>
-<td width="260" align="center" valign="top"><h3>1:30</h3>of film, from scratch</td>
+<td width="50%" valign="top"><img src="assets/v2/out.webp" alt="A laptop on a harbor wall. On its screen stand the words: An old man goes fishing. He catches a sports car. A red sports car bursts out of the screen in a splash of sea water, next to an old fisherman who has not noticed" width="100%"><h3>1. Type one sentence</h3><b>"An old man goes fishing. He catches a sports car."</b> Your agent writes the Blender scenes in Python. You get three real pictures of three different films, and point at one.<br><br><a href="GUIDE.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pills/how1-dark.svg"><img src="assets/pills/how1-light.svg" alt="Say your first sentence"></picture></a></td>
+<td width="50%" valign="top"><picture><source type="image/avif" srcset="assets/v2/draft.avif"><img src="assets/v2/draft.webp" alt="One shot of the teaser: a line moves across it, on one side the quick sketch, on the other the finished picture. Both show the fish turning into the car at the same moment" width="100%"></picture><h3>2. See the 3D animation before you render it</h3>Left of the line, the sketch. Right of it, the film. All of it moves, with light and sound, minutes after the scenes are written. You change your mind early.<br><br><a href="references/drafts.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pills/how2-dark.svg"><img src="assets/pills/how2-light.svg" alt="How the sketch works"></picture></a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="assets/v2/layers.webp" alt="One red sports car, head on, in front of an explosion. From left to right the same picture is made of lines, then of plain clay, then it is the finished film" width="100%"><h3>3. It builds the 3D models, light, fire and water</h3>Lines, clay, film. Nothing was filmed, bought or downloaded. Every object is built from code and stands in real light.<br><br><a href="references/things.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pills/how3-dark.svg"><img src="assets/pills/how3-light.svg" alt="What makes things look real"></picture></a></td>
+<td width="50%" valign="top"><a href="https://youtu.be/Xw0nJ5JlBZQ"><img src="assets/v2/thumb.webp" alt="The thumbnail of the teaser: a red sports car, one half real, the other half drawn in lines, with the words: This car is made from scratch. Click to watch the film" width="100%"></a><h3>4. Get the YouTube thumbnail, title and description</h3>Tested at the size of a stamp, with captions, chapters and a plan for the day it goes out. You post it; it never posts for you.<br><br><a href="references/posting.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pills/how4-dark.svg"><img src="assets/pills/how4-light.svg" alt="Read the posting guide"></picture></a></td>
 </tr>
 </table>
 
-<a href="https://youtu.be/tBiU9rXBn6I"><picture><source type="image/avif" srcset="assets/hashcortx-5-film.avif"><img src="assets/hashcortx-5-film.webp" alt="The HashCortx 5 release film, 3D motion graphics made in Blender with this skill: a robot hand reaches for a gold coin on a space station, everything turns to wire mesh, stars build a star, and a beam rises over Egypt at night. Click to watch it on YouTube" width="100%"></picture></a>
+<br>
 
-**Another film, the same skill. Keep your eyes on the coin.** [The HashCortx 5 release film, 2:34](https://youtu.be/tBiU9rXBn6I)
+## Start: install the skill
+
+```bash
+git clone https://github.com/Hash-7777/Opus-5.6_blender_motion_graphics_skill.git
+```
+
+Put the folder where your agent looks for skills, or open it and say *"Read AGENTS.md."* Then say one sentence. Steal this one:
+
+```text
+Make a 30 second film for my bakery's new sourdough. People should want to smell it.
+```
+
+It checks your computer, asks before it installs anything, and comes back with **three real pictures of three different films**. It is made for Opus 5.6, and any agent that can read files, run commands and look at pictures can follow it. The [guide](GUIDE.md) covers the rest: your voice, time, disk space, and what to do when something goes wrong.
 
 <br>
 
-## <img src="assets/pills/n1.svg" width="34" align="top" alt="1"> &nbsp;Type one sentence
-
-> ### An old man goes fishing. He catches a sports car.
-
-<img src="assets/v2/out.webp" alt="A laptop on a harbor wall. On its screen stand the words: An old man goes fishing. He catches a sports car. A red sports car bursts out of the screen in a splash of sea water, next to an old fisherman who has not noticed" width="100%">
-
-**That is your part.** Your agent writes the Blender scenes in Python. You get three real pictures of three different films, and you point at one.
-
-<a href="GUIDE.md"><img src="assets/pills/how1.svg" alt="Say your first sentence" height="36"></a>
-
-<br>
-
-## <img src="assets/pills/n2.svg" width="34" align="top" alt="2"> &nbsp;See the 3D animation before you render it
-
-<picture><source type="image/avif" srcset="assets/v2/draft.avif"><img src="assets/v2/draft.webp" alt="One shot of the teaser: a line moves across it, on one side the quick sketch, on the other the finished picture. Both show the fish turning into the car at the same moment" width="100%"></picture>
-
-**Left of the line, the sketch. Right of it, the film.** The whole film moves, with its light and its sound, minutes after the scenes are written. You change your mind now, and not after a night of drawing.
-
-<a href="references/drafts.md"><img src="assets/pills/how2.svg" alt="How the sketch works" height="36"></a>
-
-<br>
-
-## <img src="assets/pills/n3.svg" width="34" align="top" alt="3"> &nbsp;It builds the 3D models, light, fire and water
-
-<img src="assets/v2/layers.webp" alt="One red sports car, head on, in front of an explosion. From left to right the same picture is made of lines, then of plain clay, then it is the finished film" width="100%">
-
-**Lines. Clay. Film.** Nothing in the teaser was filmed, bought or downloaded. Every object is built from code, stands in real light, and can be opened.
+## Fire, water and things that change
 
 <table>
 <tr>
@@ -67,21 +66,13 @@
 </tr>
 </table>
 
-<a href="references/things.md"><img src="assets/pills/how3.svg" alt="What makes things look real" height="36"></a>
-
 <br>
 
-## <img src="assets/pills/n4.svg" width="34" align="top" alt="4"> &nbsp;Get the YouTube thumbnail, title and description
-
-<a href="https://youtu.be/Xw0nJ5JlBZQ"><img src="assets/v2/thumb.webp" alt="The thumbnail of the teaser: a red sports car, one half real, the other half drawn in lines, with the words: This car is made from scratch. Click to watch the film" width="100%"></a>
-
-**A film nobody opens was not made.** So you also get the thumbnail, tested at the size of a stamp, with titles, a description, chapters, captions, and a plan for the day it goes out. You post it; it never posts for you.
-
-<a href="references/posting.md"><img src="assets/pills/how4.svg" alt="Read the posting guide" height="36"></a>
-
----
-
 ## Films made with this Blender skill
+
+<a href="https://youtu.be/tBiU9rXBn6I"><picture><source type="image/avif" srcset="assets/hashcortx-5-film.avif"><img src="assets/hashcortx-5-film.webp" alt="The HashCortx 5 release film, 3D motion graphics made in Blender with this skill: a robot hand reaches for a gold coin on a space station, everything turns to wire mesh, stars build a star, and a beam rises over Egypt at night. Click to watch it on YouTube" width="100%"></picture></a>
+
+**Keep your eyes on the coin.** [The HashCortx 5 release film, 2:34](https://youtu.be/tBiU9rXBn6I)
 
 No two films share a place, a light, a material, a rhythm or a sound. **Click any of them.**
 
@@ -106,7 +97,7 @@ No two films share a place, a light, a material, a rhythm or a sound. **Click an
 
 The eight clips come with [their full source](showcase/): open one and change it. The eighth has [no light and no depth](showcase/flat.mp4), only shape, rhythm and 120 beats a minute. The car, the fish and the old man are the film's own models and are not in the download. The tools are, and the skill builds yours.
 
----
+<br>
 
 ## Usual AI video, and this
 
@@ -119,49 +110,9 @@ The eight clips come with [their full source](showcase/): open one and change it
 | A robot reads your script | You do, from twenty seconds of reading |
 | You find the mistake after you post | It hunts flashes, black holes, bad sound and wrong words first |
 
----
+<br>
 
-## Start: install the skill
-
-**1. Get it**
-
-```bash
-git clone https://github.com/Hash-7777/Opus-5.6_blender_motion_graphics_skill.git
-```
-
-**2. Give it to your agent.** Put the folder where your agent looks for skills, or open it and say *"Read AGENTS.md."* It is made for Opus 5.6, and any agent that can read files, run commands and look at pictures can follow it.
-
-**3. Say one sentence.** Steal one of these:
-
-```text
-Make a 30 second film for my bakery's new sourdough. People should want to smell it.
-```
-
-```text
-Turn my logo into a six second loop nobody expects. The logo is in this folder.
-```
-
-```text
-Make a one minute launch film for my app, narrated in my own voice. Set up my voice first.
-```
-
-It checks your computer, asks before it installs anything, and comes back with **three real pictures of three different films**. You point at one. The [guide](GUIDE.md) covers the rest: recording your voice, time, disk space, and what to do when something goes wrong.
-
-## From a sentence to a film
-
-<p>
-<img src="assets/pills/s1.svg" alt="1. One true thing" height="36">
-<img src="assets/pills/s2.svg" alt="2. Twelve ideas" height="36">
-<img src="assets/pills/s3.svg" alt="3. Hook test" height="36">
-<img src="assets/pills/s4.svg" alt="4. Three stills" height="36">
-<img src="assets/pills/s5.svg" alt="5. You pick one" height="36">
-<img src="assets/pills/s6.svg" alt="6. Voice" height="36">
-<img src="assets/pills/s7.svg" alt="7. Score" height="36">
-<img src="assets/pills/s8.svg" alt="8. Small film" height="36">
-<img src="assets/pills/s9.svg" alt="9. A stranger objects" height="36">
-<img src="assets/pills/s10.svg" alt="10. Full film" height="36">
-<img src="assets/pills/s11.svg" alt="11. Posts" height="36">
-</p>
+## What the agent does for you
 
 - **It throws away the obvious.** Twelve ideas, each with the odds that anyone else would have it. The likely ones go.
 - **It has a guide for everything.** Ideas, psychology, light, water, fire, physics, voices, music, posting. All in the folder, all free, with updates.
@@ -234,9 +185,8 @@ Yes. The skill is MIT and the music is written for your film. If you use a voice
 <p align="center"><b>Made something with it? Show the world, and leave a star so the next person finds it.</b></p>
 
 <p align="center">
-<a href="https://github.com/Hash-7777/Opus-5.6_blender_motion_graphics_skill"><img src="assets/pills/star.svg" alt="Star it" height="36"></a>
-<a href="https://youtu.be/Xw0nJ5JlBZQ"><img src="assets/pills/watch.svg" alt="Watch the film" height="36"></a>
-<a href="LICENSE"><img src="assets/pills/license.svg" alt="MIT, free forever" height="36"></a>
+<a href="https://github.com/Hash-7777/Opus-5.6_blender_motion_graphics_skill"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pills/star-dark.svg"><img src="assets/pills/star-light.svg" alt="Star it"></picture></a>
+<a href="https://youtu.be/Xw0nJ5JlBZQ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pills/watch-dark.svg"><img src="assets/pills/watch-light.svg" alt="Watch the film, 1:30"></picture></a>
 </p>
 
 <p align="center">By <b>Seif Hashish</b>. Use it, change it, sell what you make with it.</p>
