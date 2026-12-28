@@ -1,130 +1,114 @@
-<p align="center"><a href="V2_TEASER_LINK"><img src="assets/v2/teaser.webp" alt="The version 2 teaser, made in Blender with this skill: a sailfish leaps in an old harbor, a ring of light turns it into a red sports car, the car outruns an explosion and opens into its parts. Click to watch it on YouTube" width="100%"></a></p>
+<p align="center"><a href="https://youtu.be/Xw0nJ5JlBZQ"><img src="assets/v2/teaser.webp" alt="The version 2 teaser, made in Blender with this skill: a sailfish leaps in an old harbor, a ring of light turns it into a red sports car, the car outruns an explosion and opens into its parts. Click to watch it on YouTube" width="100%"></a></p>
 
 <h1 align="center">Opus 5.6 Blender Motion Graphics Skill</h1>
 
-<p align="center"><b>Text in. Film out.</b> A free, open source skill that lets an AI agent turn one sentence into a finished 3D motion graphics video: launch films, explainers, trailers, logo animations and reels, made in Blender, narrated in your own cloned voice, scored with original music, and built on the psychology of attention.</p>
+<h3 align="center">Text to 3D video, made in real Blender. You type, your agent makes the film.</h3>
+
+<p align="center">A free, open source skill that turns a sentence into a finished 3D video: launch films, explainers, trailers, logo animations and reels. Narrated in your own cloned voice, with its own music.</p>
 
 <p align="center">
-<a href="V2_TEASER_LINK"><img src="assets/pills/watch.svg" alt="Watch the film" height="36"></a>
-<a href="#new-in-version-2"><img src="assets/pills/new.svg" alt="New in version 2" height="36"></a>
-<a href="#start"><img src="assets/pills/start.svg" alt="Get it" height="36"></a>
+<a href="https://youtu.be/Xw0nJ5JlBZQ"><img src="assets/pills/watch.svg" alt="Watch the film" height="36"></a>
+<a href="#start-install-the-skill"><img src="assets/pills/start.svg" alt="Get it" height="36"></a>
 <a href="GUIDE.md"><img src="assets/pills/guide.svg" alt="First film in 5 minutes" height="36"></a>
-<a href="#one-skill-eight-worlds"><img src="assets/pills/worlds.svg" alt="Eight worlds" height="36"></a>
 <a href="https://github.com/Hash-7777/Opus-5.6_blender_motion_graphics_skill"><img src="assets/pills/star.svg" alt="Star it" height="36"></a>
 </p>
 
-<h3 align="center">He went fishing. He caught a sports car.</h3>
-
-<p align="center"><b>The whole film up there was made and rendered with this skill.</b><br>
-No camera. No studio. No video credits. One MacBook Air with 8 GB of memory, in under 12 hours.<br>
-<a href="V2_TEASER_LINK">Watch the version 2 teaser, 1:30</a></p>
-
-<p align="center">
-<img src="assets/pills/opus.svg" alt="Made for Opus 5.6" height="36">
-<img src="assets/pills/blender.svg" alt="Real Blender 3D" height="36">
-<img src="assets/pills/voice.svg" alt="Your voice, cloned" height="36">
-<img src="assets/pills/psychology.svg" alt="Psychology built in" height="36">
-<img src="assets/pills/score.svg" alt="Composes its own score" height="36">
-<img src="assets/pills/laptop.svg" alt="Runs on an 8 GB laptop" height="36">
-<img src="assets/pills/local.svg" alt="Voices stay local" height="36">
-<a href="LICENSE"><img src="assets/pills/license.svg" alt="MIT, free forever" height="36"></a>
-</p>
-
----
+<table>
+<tr>
+<td width="25%" align="center" valign="top"><h3>8 GB</h3>of memory, one laptop</td>
+<td width="25%" align="center" valign="top"><h3>Under 12 hours</h3>to draw the film</td>
+<td width="25%" align="center" valign="top"><h3>$0</h3>in video credits</td>
+<td width="25%" align="center" valign="top"><h3>1:30</h3>of film, from scratch</td>
+</tr>
+</table>
 
 <a href="https://youtu.be/tBiU9rXBn6I"><img src="assets/hashcortx-5-film.webp" alt="The HashCortx 5 release film, 3D motion graphics made in Blender with this skill: a robot hand reaches for a gold coin on a space station, everything turns to wire mesh, stars build a star, and a beam rises over Egypt at night. Click to watch it on YouTube" width="100%"></a>
 
-**Keep your eyes on the coin.** The same skill, another world: a robot hand, a gold coin, a space station, Egypt at night. [Watch the HashCortx 5 release film, 2:34](https://youtu.be/tBiU9rXBn6I)
+**Another film, the same skill. Keep your eyes on the coin.** [The HashCortx 5 release film, 2:34](https://youtu.be/tBiU9rXBn6I)
 
----
+<br>
 
-<a name="new-in-version-2"></a>
+## <img src="assets/pills/n1.svg" width="34" align="top" alt="1"> &nbsp;Type one sentence
 
-## <img src="assets/new.svg" width="26" align="top"> &nbsp;New in version 2
+> ### An old man goes fishing. He catches a sports car.
+
+<img src="assets/v2/out.webp" alt="A laptop on a harbor wall. On its screen stand the words: An old man goes fishing. He catches a sports car. A red sports car bursts out of the screen in a splash of sea water, next to an old fisherman who has not noticed" width="100%">
+
+**That is your part.** Your agent writes the Blender scenes in Python. You get three real pictures of three different films, and you point at one.
+
+<a href="GUIDE.md"><img src="assets/pills/how1.svg" alt="Say your first sentence" height="36"></a>
+
+<br>
+
+## <img src="assets/pills/n2.svg" width="34" align="top" alt="2"> &nbsp;See the 3D animation before you render it
 
 <img src="assets/v2/draft.webp" alt="One shot of the teaser: a line moves across it, on one side the quick sketch, on the other the finished picture. Both show the fish turning into the car at the same moment" width="100%">
 
-**See your film before you render it.** On the left of the line, the sketch. On the right, the finished film. The sketch is every picture of your film, moving, with its light and its sound, minutes after the scenes are written. So you change your mind in the afternoon, and not the morning after.
+**Left of the line, the sketch. Right of it, the film.** The whole film moves, with its light and its sound, minutes after the scenes are written. You change your mind now, and not after a night of drawing.
 
-<a href="references/drafts.md"><img src="assets/pills/more4.svg" alt="How to check it before the night" height="36"></a>
+<a href="references/drafts.md"><img src="assets/pills/how2.svg" alt="How the sketch works" height="36"></a>
+
+<br>
+
+## <img src="assets/pills/n3.svg" width="34" align="top" alt="3"> &nbsp;It builds the 3D models, light, fire and water
+
+<img src="assets/v2/layers.webp" alt="One red sports car, head on, in front of an explosion. From left to right the same picture is made of lines, then of plain clay, then it is the finished film" width="100%">
+
+**Lines. Clay. Film.** Nothing in the teaser was filmed, bought or downloaded. Every object is built from code, stands in real light, and can be opened.
 
 <table>
 <tr>
-<td width="50%" valign="top"><img src="assets/v2/change.webp" alt="A ring of light passes over a sailfish and every scale behind it turns over into the skin of a red car" width="100%"><br><b>One thing becomes another.</b> No fade, no melting. The new skin starts on the old one, turns over and lands. Give it any two objects.</td>
-<td width="50%" valign="top"><img src="assets/v2/looks.webp" alt="One ride round a red car while the picture changes from real to clay, blueprint, heat and lines" width="100%"><br><b>One shot, five looks.</b> Real, clay, blueprint, heat, lines. Change them on the beat.</td>
+<td width="50%" valign="top"><img src="assets/v2/change.webp" alt="A ring of light passes over a sailfish and every scale behind it turns over into the skin of a red car" width="100%"><br><b>One thing becomes another.</b> Any two things. Every scale turns over and lands.</td>
+<td width="50%" valign="top"><img src="assets/v2/fire.webp" alt="A tanker explodes and the car flies out of the blast while time stands almost still" width="100%"><br><b>Fire that burns.</b> Solved once, played at any speed, stopped in the middle.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><img src="assets/v2/fire.webp" alt="A tanker explodes and the car flies out of the blast while time stands almost still" width="100%"><br><b>Fire that is solved, not drawn.</b> Once. Then play it at any speed, or stop time in the middle of the blast.</td>
-<td width="50%" valign="top"><img src="assets/v2/water.webp" alt="A sailfish bursts out of the harbor, hangs in the air and falls onto the lens in a spray of drops" width="100%"><br><b>A leap with weight.</b> Time runs, hangs, and gravity takes over. Every drop flies its own way.</td>
+<td width="50%" valign="top"><img src="assets/v2/water.webp" alt="A sailfish bursts out of the harbor, hangs in the air and falls onto the lens in a spray of drops" width="100%"><br><b>Water with weight.</b> Foam, threads, and drops that hit the lens.</td>
+<td width="50%" valign="top"><img src="assets/v2/apart.webp" alt="The car opens into its parts, all drawn in white lines, and the camera flies through the seats" width="100%"><br><b>Open it and fly through.</b> Real, lines, open, closed, light, color.</td>
 </tr>
 </table>
 
-<img src="assets/v2/apart.webp" alt="The car opens into its parts, all drawn in white lines, and the camera flies through the seats" width="100%">
+<a href="references/things.md"><img src="assets/pills/how3.svg" alt="What makes things look real" height="36"></a>
 
-**Open it up and fly through.** A low sun in real air, clouds it lights from its own side, a sea that carries the sky and tears into foam. Paint that turns darker where it bends away, wet roads made of stones, glass, brushed metal, badges from your own logo. Cars that sit on their springs, rods that bend by the pull, drops that hit the lens. Ray traced on a small laptop, with the settings written down. The car, the fish and the old man are the film's own models and are not in the download. The tools are, and the skill builds yours.
+<br>
 
-<a href="references/things.md"><img src="assets/pills/more5.svg" alt="What makes things look real" height="36"></a>
+## <img src="assets/pills/n4.svg" width="34" align="top" alt="4"> &nbsp;Get the YouTube thumbnail, title and description
 
-<img src="assets/v2/thumbs.webp" alt="Three thumbnails for the same film: a car on an old man's fishing line with the words Got one, half a fish and half a car with the words It was a fish, and a car leaping from an explosion with the words zero dollars in video credits" width="100%">
+<a href="https://youtu.be/Xw0nJ5JlBZQ"><img src="assets/v2/thumb.webp" alt="The thumbnail of the teaser: a red sports car, one half real, the other half drawn in lines, with the words: This car is made from scratch. Click to watch the film" width="100%"></a>
 
-**Then it gets people to press play.** Three thumbnails with three different ideas, tested down to the size of a stamp. Three titles. A description, chapters on the real cuts, a caption for each site, and a plan for the day it goes out. You post it; it never posts for you.
+**A film nobody opens was not made.** So you also get the thumbnail, tested at the size of a stamp, with titles, a description, chapters, captions, and a plan for the day it goes out. You post it; it never posts for you.
 
-<a href="references/posting.md"><img src="assets/pills/more6.svg" alt="Read the posting guide" height="36"></a>
+<a href="references/posting.md"><img src="assets/pills/how4.svg" alt="Read the posting guide" height="36"></a>
 
 ---
 
-## <img src="assets/eye.svg" width="26" align="top"> &nbsp;Try not to look at the eye
+## Films made with this Blender skill
+
+No two films share a place, a light, a material, a rhythm or a sound. **Click any of them.**
 
 <a href="showcase/pins.mp4"><img src="showcase/pins.webp" alt="A wall of 22,000 pins pushes out into an eye that looks around, blinks and sinks back" width="100%"></a>
 
-**You lost.** Everybody does. That is psychology, and it is built in: what stops a thumb in two seconds, why an open question holds people, when the reward has to land, what they still remember tomorrow. Every rule says how strong its evidence is. Every opening has to beat four others before a single scene is built.
-
-<a href="references/psychology.md"><img src="assets/pills/more1.svg" alt="Read the psychology" height="36"></a>
-
-## <img src="assets/voice.svg" width="26" align="top"> &nbsp;Read for 20 seconds. Narrate every film.
-
-<a href="showcase/sand.mp4"><img src="showcase/sand.webp" alt="Salt on a blue steel plate jumps into a new figure with every vowel of a voice" width="100%"></a>
-
-**This is what a voice looks like.** Give the skill twenty seconds of yours, once. It clones it, reads the whole script in it, listens back to every word, and lands each picture on the word that names it.
-
-Hate your own voice? Describe somebody who does not exist: *"a woman of about forty, low and warm, amused, unhurried."* The voices run on your own computer, and nobody is ever cloned without their yes on record.
-
-<a href="references/voices.md"><img src="assets/pills/more2.svg" alt="Set up your voice" height="36"></a>
-
-## <img src="assets/cube.svg" width="26" align="top"> &nbsp;Find the place where it ends
-
-<a href="showcase/globe.mp4"><img src="showcase/globe.webp" alt="The camera falls into a snow globe, through the window of the cabin inside, and lands in the room it started in" width="100%"></a>
-
-**It does not.** The room is in the cabin, the cabin is in the globe, and the globe is in the room. This is real Blender: true sizes, real lenses, one light with a reason, things that fall the way things fall. Nothing melts when you look closely, and *"make the lamp warmer"* changes the lamp and nothing else.
-
-<a href="references/kit.md"><img src="assets/pills/more3.svg" alt="Open the Blender kit" height="36"></a>
-
----
-
-## One skill. Eight worlds.
-
-You have seen three. Here are the other five. No two share a place, a light, a material, a rhythm or a sound. **Click any of them for full size and its own score.**
-
-<a href="showcase/silk.mp4"><img src="showcase/silk.webp" alt="A red silk sheet rises into the shape of a dancer, turns, and falls: nobody was inside" width="100%"></a>
-
-**Nobody there.** A silk sheet stands up, dances, and drops. Real cloth, on a body you never see.
+**Try not to look at the eye.** You lost. Everybody does. That is [psychology](references/psychology.md), and it is built in: what stops a thumb in two seconds, why an open question holds people, when the reward has to land.
 
 <table>
 <tr>
-<td width="50%"><a href="showcase/watch.mp4"><img src="showcase/watch.webp" alt="A watch movement hangs in the air in pieces, falls together and runs" width="100%"></a><br><b>Falling into place.</b> Every wheel has true teeth and turns at the speed its neighbor gives it.</td>
-<td width="50%"><a href="showcase/neon.mp4"><img src="showcase/neon.webp" alt="The word STAY trembles upside down in a puddle, then the camera climbs to the neon sign" width="100%"></a><br><b>Stay.</b> You read it in the puddle first, upside down.</td>
+<td width="50%" valign="top"><a href="showcase/sand.mp4"><img src="showcase/sand.webp" alt="Salt on a blue steel plate jumps into a new figure with every vowel of a voice" width="100%"></a><br><b>This is what a voice looks like.</b> Read for twenty seconds, once. It <a href="references/voices.md">narrates every film as you</a>, on your own computer.</td>
+<td width="50%" valign="top"><a href="showcase/globe.mp4"><img src="showcase/globe.webp" alt="The camera falls into a snow globe, through the window of the cabin inside, and lands in the room it started in" width="100%"></a><br><b>Find the place where it ends.</b> The room is in the globe, and the globe is in the room.</td>
 </tr>
 <tr>
-<td width="50%"><a href="showcase/paper.mp4"><img src="showcase/paper.webp" alt="A paper whale leaps over a paper sea in front of a paper sun" width="100%"></a><br><b>The paper sea.</b> Stop motion, with a hand that never puts a sheet back quite the same.</td>
-<td width="50%"><a href="showcase/flat.mp4"><img src="showcase/flat.webp" alt="A red dot falls, fills the frame, becomes the word MOVE and then a board of turning tiles" width="100%"></a><br><b>One dot.</b> No light, no depth. Only shape, rhythm and 120 beats a minute.</td>
+<td width="50%" valign="top"><a href="showcase/silk.mp4"><img src="showcase/silk.webp" alt="A red silk sheet rises into the shape of a dancer, turns, and falls: nobody was inside" width="100%"></a><br><b>Nobody there.</b> Real cloth, on a body you never see.</td>
+<td width="50%" valign="top"><a href="showcase/watch.mp4"><img src="showcase/watch.webp" alt="A watch movement hangs in the air in pieces, falls together and runs" width="100%"></a><br><b>Falling into place.</b> Every wheel turns at the speed its neighbor gives it.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="showcase/neon.mp4"><img src="showcase/neon.webp" alt="The word STAY trembles upside down in a puddle, then the camera climbs to the neon sign" width="100%"></a><br><b>Stay.</b> You read it in the puddle first, upside down.</td>
+<td width="50%" valign="top"><a href="showcase/paper.mp4"><img src="showcase/paper.webp" alt="A paper whale leaps over a paper sea in front of a paper sun" width="100%"></a><br><b>The paper sea.</b> Stop motion, with a hand that never puts a sheet back quite the same.</td>
 </tr>
 </table>
 
-All eight were made in Blender, from code, on a laptop with 8 GB of memory. Their full source is in [`showcase/`](showcase/): open one and change it.
+The eight clips come with [their full source](showcase/): open one and change it. The eighth has [no light and no depth](showcase/flat.mp4), only shape, rhythm and 120 beats a minute. The car, the fish and the old man are the film's own models and are not in the download. The tools are, and the skill builds yours.
 
 ---
 
-## You know the usual AI video
+## Usual AI video, and this
 
 | The usual | This |
 |---|---|
@@ -137,7 +121,7 @@ All eight were made in Blender, from code, on a laptop with 8 GB of memory. Thei
 
 ---
 
-## Start
+## Start: install the skill
 
 **1. Get it**
 
@@ -180,9 +164,25 @@ It checks your computer, asks before it installs anything, and comes back with *
 </p>
 
 - **It throws away the obvious.** Twelve ideas, each with the odds that anyone else would have it. The likely ones go.
+- **It has a guide for everything.** Ideas, psychology, light, water, fire, physics, voices, music, posting. All in the folder, all free, with updates.
 - **It looks at its own work.** Draw, look, object, fix. Then a critic who has never seen the plan.
 - **It composes.** A new score for every film, on the same clock as the picture. Nothing from a library.
 - **It finishes.** The film, thumbnails, titles, description and captions, ready to post.
+
+<details>
+<summary><b>What is new in version 2</b></summary>
+<br>
+
+- **A moving sketch of the whole film** before the long drawing, in its real colors.
+- **One thing turns into another**, and one shot in five looks: real, clay, blueprint, heat, lines.
+- **Fire, water, sun, sky and sea** that behave like the real ones.
+- **Physics for living things and machines:** springs under a car, bending rods, arms that reach, a body that swims.
+- **Ray tracing on a small laptop**, with the exact settings for a whole film.
+- **Better matter:** car paint, wet roads, brushed metal, glass, badges from your own logo.
+- **A posting guide:** titles, thumbnails, descriptions, captions and the day it goes out.
+- **More checks:** flashes that are too fast, damaged pictures, words that do not fit.
+
+</details>
 
 <details>
 <summary><b>What is in the folder</b></summary>
@@ -235,7 +235,7 @@ Yes. The skill is MIT and the music is written for your film. If you use a voice
 
 <p align="center">
 <a href="https://github.com/Hash-7777/Opus-5.6_blender_motion_graphics_skill"><img src="assets/pills/star.svg" alt="Star it" height="36"></a>
-<a href="https://youtu.be/tBiU9rXBn6I"><img src="assets/pills/watch.svg" alt="Watch the film" height="36"></a>
+<a href="https://youtu.be/Xw0nJ5JlBZQ"><img src="assets/pills/watch.svg" alt="Watch the film" height="36"></a>
 <a href="LICENSE"><img src="assets/pills/license.svg" alt="MIT, free forever" height="36"></a>
 </p>
 

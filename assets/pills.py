@@ -13,11 +13,8 @@ ICON = dict(
     laptop='<path d="M5 5.500h14v10H5zM2.500 19h19"/>', key='<circle cx="8" cy="14.500" r="4"/><path d="M11 11.700L19.500 4M16 7.200l2.800 2.800"/>', spark='<path d="M12 3v18M3 12h18M5.800 5.800l12.400 12.400M18.200 5.800L5.800 18.200"/>', grid='<path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/>', lock='<path d="M5.500 11h13v9h-13zM8.500 11V8a3.500 3.500 0 0 1 7 0v3"/>')
 # name: (text, icon or number, filled)
 PILLS = dict(
-    watch=('Watch the film', 'play', 1), start=('Get it', 'down', 0), guide=('First film in 5 minutes', 'book', 0), worlds=('Eight worlds', 'grid', 0), star=('Star it', 'star', 0),
-    opus=('Made for Opus 5.6', 'spark', 0), blender=('Real Blender 3D', 'cube', 0), voice=('Your voice, cloned', 'voice', 0), psychology=('Psychology built in', 'eye', 0), score=('Composes its own score', 'note', 0), laptop=('Runs on an 8 GB laptop', 'laptop', 0), license=('MIT, free forever', 'key', 0), local=('Voices stay local', 'lock', 0),
-    new=('New in version 2', 'spark', 0), more4=('How to check it before the night', 'eye', 0), more5=('What makes things look real', 'cube', 0), more6=('Read the posting guide', 'play', 0),
-    more1=('Read the psychology', 'eye', 0), more2=('Set up your voice', 'voice', 0), more3=('Open the Blender kit', 'cube', 0),
-    s1=('One true thing', 1, 0), s2=('Twelve ideas', 2, 0), s3=('Hook test', 3, 0), s4=('Three stills', 4, 0), s5=('You pick one', 5, 1), s6=('Voice', 6, 0), s7=('Score', 7, 0), s8=('Small film', 8, 0), s9=('A stranger objects', 9, 0), s10=('Full film', 10, 0), s11=('Posts', 11, 1))
+    watch=('Watch the film', 'play', 1), start=('Get it', 'down', 0), guide=('First film in 5 minutes', 'book', 0), star=('Star it', 'star', 0),
+    license=('MIT, free forever', 'key', 0),             how1=('Say your first sentence', 'book', 0), how2=('How the sketch works', 'eye', 0), how3=('What makes things look real', 'cube', 0), how4=('Read the posting guide', 'play', 0),     s1=('One true thing', 1, 0), s2=('Twelve ideas', 2, 0), s3=('Hook test', 3, 0), s4=('Three stills', 4, 0), s5=('You pick one', 5, 1), s6=('Voice', 6, 0), s7=('Score', 7, 0), s8=('Small film', 8, 0), s9=('A stranger objects', 9, 0), s10=('Full film', 10, 0), s11=('Posts', 11, 1))
 size, tall = 15, 36
 for name, (text, icon, filled) in PILLS.items():
     w = ImageFont.truetype(FONT, 200, index=10 if FONT.endswith('.ttc') else 0).getlength(text) * size / 200; lead = 15; body = lead + 18 + 9; W = round(body + w + 17)
@@ -25,4 +22,6 @@ for name, (text, icon, filled) in PILLS.items():
     if isinstance(icon, int): left = f'<circle cx="{lead + 7}" cy="{tall / 2}" r="10.5" fill="none" stroke="{mark}" stroke-width="1.4"/><text x="{lead + 7}" y="{tall / 2 + 4}" font-size="11.5" text-anchor="middle" fill="{mark}">{icon}</text>'
     else: left = f'<svg x="{lead - 1}" y="{tall / 2 - 9}" width="18" height="18" viewBox="0 0 24 24" fill="none" color="{mark}" stroke="{mark}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">{ICON[icon]}</svg>'
     open(f'{H}/{name}.svg', 'w').write(f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{tall}" viewBox="0 0 {W} {tall}" role="img" aria-label="{text}"><!-- Copyright (c) 2026 Seif Hashish. MIT License. --><rect x=".75" y=".75" width="{W - 1.5}" height="{tall - 1.5}" rx="{(tall - 1.5) / 2}" fill="{back}" stroke="{edge}" stroke-width="1.5"/><g font-family="\'Helvetica Neue\', Helvetica, Arial, \'Segoe UI\', sans-serif" font-weight="500">{left}<text x="{body}" y="{tall / 2 + 5.2}" font-size="{size}" textLength="{w:.1f}" lengthAdjust="spacingAndGlyphs" fill="{ink}">{text}</text></g></svg>\n')
+for i in range(1, 5):          # the numbers of the four acts
+    open(f'{H}/n{i}.svg', 'w').write(f'<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40" role="img" aria-label="{i}"><!-- Copyright (c) 2026 Seif Hashish. MIT License. --><circle cx="20" cy="20" r="19" fill="{GOLD}"/><text x="20" y="27.5" font-family="\'Helvetica Neue\', Helvetica, Arial, \'Segoe UI\', sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="{INK}">{i}</text></svg>')
 print(len(PILLS), 'pills')
