@@ -15,10 +15,10 @@
 
 <table>
 <tr>
-<td width="25%" align="center" valign="top"><h3>8 GB</h3>of memory, one laptop</td>
-<td width="25%" align="center" valign="top"><h3>Under 12 hours</h3>to draw the film</td>
-<td width="25%" align="center" valign="top"><h3>$0</h3>in video credits</td>
-<td width="25%" align="center" valign="top"><h3>1:30</h3>of film, from scratch</td>
+<td width="260" align="center" valign="top"><h3>8 GB</h3>of memory, one laptop</td>
+<td width="260" align="center" valign="top"><h3>Under 12 hours</h3>to draw the film</td>
+<td width="260" align="center" valign="top"><h3>$0</h3>in video credits</td>
+<td width="260" align="center" valign="top"><h3>1:30</h3>of film, from scratch</td>
 </tr>
 </table>
 
