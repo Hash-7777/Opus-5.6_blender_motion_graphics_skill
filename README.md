@@ -1,4 +1,4 @@
-<p align="center"><a href="https://youtu.be/Xw0nJ5JlBZQ"><img src="assets/v2/teaser.webp" alt="The version 2 teaser, made in Blender with this skill: a sailfish leaps in an old harbor, a ring of light turns it into a red sports car, the car outruns an explosion and opens into its parts. Click to watch it on YouTube" width="100%"></a></p>
+<p align="center"><a href="https://youtu.be/Xw0nJ5JlBZQ"><picture><source type="image/avif" srcset="assets/v2/teaser.avif"><img src="assets/v2/teaser.webp" alt="The version 2 teaser, made in Blender with this skill: a sailfish leaps in an old harbor, a ring of light turns it into a red sports car, the car outruns an explosion and opens into its parts. Click to watch it on YouTube" width="100%"></picture></a></p>
 
 <h1 align="center">Opus 5.6 Blender Motion Graphics Skill</h1>
 
@@ -22,7 +22,7 @@
 </tr>
 </table>
 
-<a href="https://youtu.be/tBiU9rXBn6I"><img src="assets/hashcortx-5-film.webp" alt="The HashCortx 5 release film, 3D motion graphics made in Blender with this skill: a robot hand reaches for a gold coin on a space station, everything turns to wire mesh, stars build a star, and a beam rises over Egypt at night. Click to watch it on YouTube" width="100%"></a>
+<a href="https://youtu.be/tBiU9rXBn6I"><picture><source type="image/avif" srcset="assets/hashcortx-5-film.avif"><img src="assets/hashcortx-5-film.webp" alt="The HashCortx 5 release film, 3D motion graphics made in Blender with this skill: a robot hand reaches for a gold coin on a space station, everything turns to wire mesh, stars build a star, and a beam rises over Egypt at night. Click to watch it on YouTube" width="100%"></picture></a>
 
 **Another film, the same skill. Keep your eyes on the coin.** [The HashCortx 5 release film, 2:34](https://youtu.be/tBiU9rXBn6I)
 
@@ -42,7 +42,7 @@
 
 ## <img src="assets/pills/n2.svg" width="34" align="top" alt="2"> &nbsp;See the 3D animation before you render it
 
-<img src="assets/v2/draft.webp" alt="One shot of the teaser: a line moves across it, on one side the quick sketch, on the other the finished picture. Both show the fish turning into the car at the same moment" width="100%">
+<picture><source type="image/avif" srcset="assets/v2/draft.avif"><img src="assets/v2/draft.webp" alt="One shot of the teaser: a line moves across it, on one side the quick sketch, on the other the finished picture. Both show the fish turning into the car at the same moment" width="100%"></picture>
 
 **Left of the line, the sketch. Right of it, the film.** The whole film moves, with its light and its sound, minutes after the scenes are written. You change your mind now, and not after a night of drawing.
 
@@ -58,12 +58,12 @@
 
 <table>
 <tr>
-<td width="50%" valign="top"><img src="assets/v2/change.webp" alt="A ring of light passes over a sailfish and every scale behind it turns over into the skin of a red car" width="100%"><br><b>One thing becomes another.</b> Any two things. Every scale turns over and lands.</td>
-<td width="50%" valign="top"><img src="assets/v2/fire.webp" alt="A tanker explodes and the car flies out of the blast while time stands almost still" width="100%"><br><b>Fire that burns.</b> Solved once, played at any speed, stopped in the middle.</td>
+<td width="50%" valign="top"><picture><source type="image/avif" srcset="assets/v2/change.avif"><img src="assets/v2/change.webp" alt="A ring of light passes over a sailfish and every scale behind it turns over into the skin of a red car" width="100%"></picture><br><b>One thing becomes another.</b> Any two things. Every scale turns over and lands.</td>
+<td width="50%" valign="top"><picture><source type="image/avif" srcset="assets/v2/fire.avif"><img src="assets/v2/fire.webp" alt="A tanker explodes and the car flies out of the blast while time stands almost still" width="100%"></picture><br><b>Fire that burns.</b> Solved once, played at any speed, stopped in the middle.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><img src="assets/v2/water.webp" alt="A sailfish bursts out of the harbor, hangs in the air and falls onto the lens in a spray of drops" width="100%"><br><b>Water with weight.</b> Foam, threads, and drops that hit the lens.</td>
-<td width="50%" valign="top"><img src="assets/v2/apart.webp" alt="The car opens into its parts, all drawn in white lines, and the camera flies through the seats" width="100%"><br><b>Open it and fly through.</b> Real, lines, open, closed, light, color.</td>
+<td width="50%" valign="top"><picture><source type="image/avif" srcset="assets/v2/water.avif"><img src="assets/v2/water.webp" alt="A sailfish bursts out of the harbor, hangs in the air and falls onto the lens in a spray of drops" width="100%"></picture><br><b>Water with weight.</b> Foam, threads, and drops that hit the lens.</td>
+<td width="50%" valign="top"><picture><source type="image/avif" srcset="assets/v2/apart.avif"><img src="assets/v2/apart.webp" alt="The car opens into its parts, all drawn in white lines, and the camera flies through the seats" width="100%"></picture><br><b>Open it and fly through.</b> Real, lines, open, closed, light, color.</td>
 </tr>
 </table>
 
@@ -85,22 +85,22 @@
 
 No two films share a place, a light, a material, a rhythm or a sound. **Click any of them.**
 
-<a href="showcase/pins.mp4"><img src="showcase/pins.webp" alt="A wall of 22,000 pins pushes out into an eye that looks around, blinks and sinks back" width="100%"></a>
+<a href="showcase/pins.mp4"><picture><source type="image/avif" srcset="showcase/pins.avif"><img src="showcase/pins.webp" alt="A wall of 22,000 pins pushes out into an eye that looks around, blinks and sinks back" width="100%"></picture></a>
 
 **Try not to look at the eye.** You lost. Everybody does. That is [psychology](references/psychology.md), and it is built in: what stops a thumb in two seconds, why an open question holds people, when the reward has to land.
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="showcase/sand.mp4"><img src="showcase/sand.webp" alt="Salt on a blue steel plate jumps into a new figure with every vowel of a voice" width="100%"></a><br><b>This is what a voice looks like.</b> Read for twenty seconds, once. It <a href="references/voices.md">narrates every film as you</a>, on your own computer.</td>
-<td width="50%" valign="top"><a href="showcase/globe.mp4"><img src="showcase/globe.webp" alt="The camera falls into a snow globe, through the window of the cabin inside, and lands in the room it started in" width="100%"></a><br><b>Find the place where it ends.</b> The room is in the globe, and the globe is in the room.</td>
+<td width="50%" valign="top"><a href="showcase/sand.mp4"><picture><source type="image/avif" srcset="showcase/sand.avif"><img src="showcase/sand.webp" alt="Salt on a blue steel plate jumps into a new figure with every vowel of a voice" width="100%"></picture></a><br><b>This is what a voice looks like.</b> Read for twenty seconds, once. It <a href="references/voices.md">narrates every film as you</a>, on your own computer.</td>
+<td width="50%" valign="top"><a href="showcase/globe.mp4"><picture><source type="image/avif" srcset="showcase/globe.avif"><img src="showcase/globe.webp" alt="The camera falls into a snow globe, through the window of the cabin inside, and lands in the room it started in" width="100%"></picture></a><br><b>Find the place where it ends.</b> The room is in the globe, and the globe is in the room.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="showcase/silk.mp4"><img src="showcase/silk.webp" alt="A red silk sheet rises into the shape of a dancer, turns, and falls: nobody was inside" width="100%"></a><br><b>Nobody there.</b> Real cloth, on a body you never see.</td>
-<td width="50%" valign="top"><a href="showcase/watch.mp4"><img src="showcase/watch.webp" alt="A watch movement hangs in the air in pieces, falls together and runs" width="100%"></a><br><b>Falling into place.</b> Every wheel turns at the speed its neighbor gives it.</td>
+<td width="50%" valign="top"><a href="showcase/silk.mp4"><picture><source type="image/avif" srcset="showcase/silk.avif"><img src="showcase/silk.webp" alt="A red silk sheet rises into the shape of a dancer, turns, and falls: nobody was inside" width="100%"></picture></a><br><b>Nobody there.</b> Real cloth, on a body you never see.</td>
+<td width="50%" valign="top"><a href="showcase/watch.mp4"><picture><source type="image/avif" srcset="showcase/watch.avif"><img src="showcase/watch.webp" alt="A watch movement hangs in the air in pieces, falls together and runs" width="100%"></picture></a><br><b>Falling into place.</b> Every wheel turns at the speed its neighbor gives it.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="showcase/neon.mp4"><img src="showcase/neon.webp" alt="The word STAY trembles upside down in a puddle, then the camera climbs to the neon sign" width="100%"></a><br><b>Stay.</b> You read it in the puddle first, upside down.</td>
-<td width="50%" valign="top"><a href="showcase/paper.mp4"><img src="showcase/paper.webp" alt="A paper whale leaps over a paper sea in front of a paper sun" width="100%"></a><br><b>The paper sea.</b> Stop motion, with a hand that never puts a sheet back quite the same.</td>
+<td width="50%" valign="top"><a href="showcase/neon.mp4"><picture><source type="image/avif" srcset="showcase/neon.avif"><img src="showcase/neon.webp" alt="The word STAY trembles upside down in a puddle, then the camera climbs to the neon sign" width="100%"></picture></a><br><b>Stay.</b> You read it in the puddle first, upside down.</td>
+<td width="50%" valign="top"><a href="showcase/paper.mp4"><picture><source type="image/avif" srcset="showcase/paper.avif"><img src="showcase/paper.webp" alt="A paper whale leaps over a paper sea in front of a paper sun" width="100%"></picture></a><br><b>The paper sea.</b> Stop motion, with a hand that never puts a sheet back quite the same.</td>
 </tr>
 </table>
 
