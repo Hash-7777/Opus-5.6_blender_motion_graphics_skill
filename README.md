@@ -180,6 +180,10 @@ The skill is free, MIT, with its guide inside. No video credits, no MCP server. 
 **Can I use the films for my business?**
 Yes. The skill is MIT and the music is written for your film. If you use a voice engine, look at its own license first; the [voice guide](references/voices.md) lists them.
 
+## Stars over time
+
+<p align="center"><a href="https://star-history.com/#Hash-7777/Opus-5.6_blender_motion_graphics_skill&Date"><picture><source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=hash-7777%2Fopus-5.6_blender_motion_graphics_skill&type=Date&theme=dark"><img src="https://api.star-history.com/svg?repos=hash-7777%2Fopus-5.6_blender_motion_graphics_skill&type=Date" alt="Stars over time for the Opus 5.6 Blender Motion Graphics Skill" width="720"></picture></a></p>
+
 ---
 
 <p align="center"><b>Made something with it? Show the world, and leave a star so the next person finds it.</b></p>
