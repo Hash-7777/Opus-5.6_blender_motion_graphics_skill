@@ -5,7 +5,7 @@ You need no Blender skills. You describe, choose and say stop. Your agent does t
 ## 1. Give the skill to your agent
 
 ```bash
-git clone https://github.com/Hash-7777/Opus-5.6_blender_motion_graphics_skill.git
+git clone --depth 1 https://github.com/Hash-7777/Opus-5.6_blender_motion_graphics_skill.git
 ```
 
 - **An agent with skills:** put the folder where it looks for them (for many that is `~/.claude/skills/`, or `.claude/skills/` in a project). It finds the skill by itself when you ask for a video.

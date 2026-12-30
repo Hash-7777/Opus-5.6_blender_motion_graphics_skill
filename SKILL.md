@@ -1,7 +1,8 @@
 ---
 name: blender-motion-graphics
-description: Turns one sentence into a finished motion graphics film, made in Blender, with an idea of its own, hooks built on attention research, a natural or cloned voice, original music and a master that passes its checks. Use for launch films, product videos, trailers, explainers, title sequences, logo reveals, loops, reels, 3D animation and kinetic type, whenever someone asks for a video, an animation, a promo or motion graphics. Covers ideas, psychology, branding, Blender scenes, physics, materials, voices, voice cloning with permission, scores, rendering on an ordinary laptop, checking and delivery.
+description: Turns one sentence into a finished motion graphics film in Blender, with voice and original music. For launch films, trailers, explainers, titles, logos, loops, reels, any video or animation.
 license: MIT
+compatibility: Blender 5, Python 3 with numpy, scipy and pillow, ffmpeg, and an agent that may run commands and write files on this computer. A Chromium browser is optional. The scripts do not go online.
 metadata:
   author: Seif Hashish
   version: 2.0.0

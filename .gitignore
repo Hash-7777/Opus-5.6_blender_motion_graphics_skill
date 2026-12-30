@@ -1,7 +1,6 @@
 # never leave this computer: voices of people, films, pictures, anything private
 voices/
 *.wav
-!showcase/**/sound.wav
 frames/
 stills/
 films/

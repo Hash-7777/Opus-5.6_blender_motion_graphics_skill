@@ -42,8 +42,10 @@
 ## Start: install the skill
 
 ```bash
-git clone https://github.com/Hash-7777/Opus-5.6_blender_motion_graphics_skill.git
+git clone --depth 1 https://github.com/Hash-7777/Opus-5.6_blender_motion_graphics_skill.git
 ```
+
+The download is about 5 MB.
 
 Put the folder where your agent looks for skills, or open it and say *"Read AGENTS.md."* Then say one sentence. Steal this one:
 
@@ -78,26 +80,26 @@ It checks your computer, asks before it installs anything, and comes back with *
 
 No two films share a place, a light, a material, a rhythm or a sound. **Click any of them.**
 
-<a href="showcase/pins.mp4"><picture><source type="image/avif" srcset="showcase/pins.avif"><img src="showcase/pins.webp" alt="A wall of 22,000 pins pushes out into an eye that looks around, blinks and sinks back" width="100%"></picture></a>
+<a href="https://github.com/Hash-7777/Opus-5.6_blender_motion_graphics_skill/blob/media/showcase/pins.mp4"><picture><source type="image/avif" srcset="showcase/pins.avif"><img src="showcase/pins.webp" alt="A wall of 22,000 pins pushes out into an eye that looks around, blinks and sinks back" width="100%"></picture></a>
 
 **Try not to look at the eye.** You lost. Everybody does. That is [psychology](references/psychology.md), and it is built in: what stops a thumb in two seconds, why an open question holds people, when the reward has to land.
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="showcase/sand.mp4"><picture><source type="image/avif" srcset="showcase/sand.avif"><img src="showcase/sand.webp" alt="Salt on a blue steel plate jumps into a new figure with every vowel of a voice" width="100%"></picture></a><br><b>This is what a voice looks like.</b> Read for twenty seconds, once. It <a href="references/voices.md">narrates every film as you</a>, on your own computer.</td>
-<td width="50%" valign="top"><a href="showcase/globe.mp4"><picture><source type="image/avif" srcset="showcase/globe.avif"><img src="showcase/globe.webp" alt="The camera falls into a snow globe, through the window of the cabin inside, and lands in the room it started in" width="100%"></picture></a><br><b>Find the place where it ends.</b> The room is in the globe, and the globe is in the room.</td>
+<td width="50%" valign="top"><a href="https://github.com/Hash-7777/Opus-5.6_blender_motion_graphics_skill/blob/media/showcase/sand.mp4"><picture><source type="image/avif" srcset="showcase/sand.avif"><img src="showcase/sand.webp" alt="Salt on a blue steel plate jumps into a new figure with every vowel of a voice" width="100%"></picture></a><br><b>This is what a voice looks like.</b> Read for twenty seconds, once. It <a href="references/voices.md">narrates every film as you</a>, on your own computer.</td>
+<td width="50%" valign="top"><a href="https://github.com/Hash-7777/Opus-5.6_blender_motion_graphics_skill/blob/media/showcase/globe.mp4"><picture><source type="image/avif" srcset="showcase/globe.avif"><img src="showcase/globe.webp" alt="The camera falls into a snow globe, through the window of the cabin inside, and lands in the room it started in" width="100%"></picture></a><br><b>Find the place where it ends.</b> The room is in the globe, and the globe is in the room.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="showcase/silk.mp4"><picture><source type="image/avif" srcset="showcase/silk.avif"><img src="showcase/silk.webp" alt="A red silk sheet rises into the shape of a dancer, turns, and falls: nobody was inside" width="100%"></picture></a><br><b>Nobody there.</b> Real cloth, on a body you never see.</td>
-<td width="50%" valign="top"><a href="showcase/watch.mp4"><picture><source type="image/avif" srcset="showcase/watch.avif"><img src="showcase/watch.webp" alt="A watch movement hangs in the air in pieces, falls together and runs" width="100%"></picture></a><br><b>Falling into place.</b> Every wheel turns at the speed its neighbor gives it.</td>
+<td width="50%" valign="top"><a href="https://github.com/Hash-7777/Opus-5.6_blender_motion_graphics_skill/blob/media/showcase/silk.mp4"><picture><source type="image/avif" srcset="showcase/silk.avif"><img src="showcase/silk.webp" alt="A red silk sheet rises into the shape of a dancer, turns, and falls: nobody was inside" width="100%"></picture></a><br><b>Nobody there.</b> Real cloth, on a body you never see.</td>
+<td width="50%" valign="top"><a href="https://github.com/Hash-7777/Opus-5.6_blender_motion_graphics_skill/blob/media/showcase/watch.mp4"><picture><source type="image/avif" srcset="showcase/watch.avif"><img src="showcase/watch.webp" alt="A watch movement hangs in the air in pieces, falls together and runs" width="100%"></picture></a><br><b>Falling into place.</b> Every wheel turns at the speed its neighbor gives it.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="showcase/neon.mp4"><picture><source type="image/avif" srcset="showcase/neon.avif"><img src="showcase/neon.webp" alt="The word STAY trembles upside down in a puddle, then the camera climbs to the neon sign" width="100%"></picture></a><br><b>Stay.</b> You read it in the puddle first, upside down.</td>
-<td width="50%" valign="top"><a href="showcase/paper.mp4"><picture><source type="image/avif" srcset="showcase/paper.avif"><img src="showcase/paper.webp" alt="A paper whale leaps over a paper sea in front of a paper sun" width="100%"></picture></a><br><b>The paper sea.</b> Stop motion, with a hand that never puts a sheet back quite the same.</td>
+<td width="50%" valign="top"><a href="https://github.com/Hash-7777/Opus-5.6_blender_motion_graphics_skill/blob/media/showcase/neon.mp4"><picture><source type="image/avif" srcset="showcase/neon.avif"><img src="showcase/neon.webp" alt="The word STAY trembles upside down in a puddle, then the camera climbs to the neon sign" width="100%"></picture></a><br><b>Stay.</b> You read it in the puddle first, upside down.</td>
+<td width="50%" valign="top"><a href="https://github.com/Hash-7777/Opus-5.6_blender_motion_graphics_skill/blob/media/showcase/paper.mp4"><picture><source type="image/avif" srcset="showcase/paper.avif"><img src="showcase/paper.webp" alt="A paper whale leaps over a paper sea in front of a paper sun" width="100%"></picture></a><br><b>The paper sea.</b> Stop motion, with a hand that never puts a sheet back quite the same.</td>
 </tr>
 </table>
 
-The eight clips come with [their full source](showcase/): open one and change it. The eighth has [no light and no depth](showcase/flat.mp4), only shape, rhythm and 120 beats a minute. The car, the fish and the old man are the film's own models and are not in the download. The tools are, and the skill builds yours.
+The eight clips come with [their full source](showcase/): open one and change it. The eighth has [no light and no depth](https://github.com/Hash-7777/Opus-5.6_blender_motion_graphics_skill/blob/media/showcase/flat.mp4), only shape, rhythm and 120 beats a minute. The car, the fish and the old man are the film's own models and are not in the download. The tools are, and the skill builds yours.
 
 <br>
 
@@ -158,7 +160,14 @@ The eight clips come with [their full source](showcase/): open one and change it
 <summary><b>What it needs</b></summary>
 <br>
 
-Blender 5 or newer, ffmpeg and Python, all free. A browser of the Chromium family for the quick sketch; without one it draws a slower preview. Tested on a Mac with an Apple chip; written for Linux and Windows too, where the setup check tells your agent what is missing. The strongest voice engines need the Apple chip; cloning has a slower way for everything else.
+| | |
+|---|---|
+| **Programs** | Blender 5 or newer, ffmpeg and Python, all free. A browser of the Chromium family for the quick sketch; without one it draws a slower preview |
+| **Computer** | tested on a Mac with an Apple chip; written for Linux and Windows too, where the setup check tells your agent what is missing. The strongest voice engines need the Apple chip; cloning has a slower way for everything else |
+| **Where** | best with an agent that works on your own computer, in a folder of your project. A web chat cannot start your Blender |
+| **Upload by hand** | the skill is about 5 MB and its description is short, so it also fits where a skill is uploaded as a file |
+| **Permission** | to run commands: the scripts start Blender, Python, ffmpeg and, for the sketch, a hidden browser with an empty profile. They write into the folder of your work and this folder. Your agent asks you for it the way it always does |
+| **Internet** | the scripts never go online and send nothing. A voice engine you choose to install may fetch its own model; your agent asks you first |
 
 </details>
 

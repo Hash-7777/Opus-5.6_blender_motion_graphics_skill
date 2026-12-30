@@ -15,7 +15,7 @@ Eight clips of five seconds, made with this skill to show how far apart two film
 
 And one wide loop, [`banner`](banner.avif), from [its own scene](banner/scene.py): four blocks that read TEXT from the front and FILM from the side. Each block is what two letters have in common, one cut through it from the front and one from the right, so it works for any two words of the same length whose letters have ink at every height.
 
-[`sound.py`](sound.py) holds the eight scores, on the same moments as the pictures.
+[`sound.py`](sound.py) holds the eight scores, on the same moments as the pictures. The finished clips in 1080p and their sound are on the [media branch](https://github.com/Hash-7777/Opus-5.6_blender_motion_graphics_skill/tree/media/showcase), so that the skill stays small.
 
 ```bash
 showcase/render.sh                 # draws them all at 1920x1080: about an hour on a small laptop
