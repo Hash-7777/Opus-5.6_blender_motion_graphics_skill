@@ -20,6 +20,8 @@
 <a href="LICENSE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pills/lic-dark.svg"><img src="assets/pills/lic-light.svg" alt="MIT license"></picture></a>
 </p>
 
+<p align="center">Also out now: the <a href="https://github.com/Hash-7777/frontier_blender_skill"><b>Frontier Blender Skill</b></a>, for films and for game assets.</p>
+
 <br>
 
 ## How it works: four steps from a sentence to a film
